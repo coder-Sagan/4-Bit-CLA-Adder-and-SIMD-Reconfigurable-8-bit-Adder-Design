@@ -2,35 +2,35 @@
 
 .option scale=90n
 
-M1000 a b out vdd pfet w=30 l=2
+M1000 a b out vdd CMOSP w=30 l=2
 +  ad=0.18n pd=72u as=0.12n ps=38u
-M1001 a_14_12# a gnd Gnd nfet w=20 l=2
+M1001 a_14_12# a gnd Gnd CMOSN w=20 l=2
 +  ad=0.14n pd=54u as=100p ps=50u
-M1002 a_14_12# a vdd vdd pfet w=40 l=2
+M1002 a_14_12# a vdd vdd CMOSP w=40 l=2
 +  ad=0.28n pd=94u as=0.2n ps=90u
-M1003 out a_14_12# b Gnd nfet w=10 l=2
+M1003 out a_14_12# b Gnd CMOSN w=10 l=2
 +  ad=40p pd=18u as=60p ps=32u
-M1004 out a b vdd pfet w=30 l=2
+M1004 out a b vdd CMOSP w=30 l=2
 +  ad=0.12n pd=38u as=0.18n ps=72u
-M1005 a_14_12# b out Gnd nfet w=10 l=2
+M1005 a_14_12# b out Gnd CMOSN w=10 l=2
 +  ad=60p pd=32u as=40p ps=18u
-C0 a out 0.01823f
-C1 gnd a 0.00266f
+C0 vdd a_14_12# 0.02732f
+C1 out a_14_12# 0.0678f
 C2 a a_14_12# 0.03774f
-C3 b out 0.1364f
-C4 gnd b 0.00107f
-C5 out vdd 0.01621f
-C6 b a_14_12# 0.17765f
-C7 a_14_12# vdd 0.02732f
-C8 gnd out 0
-C9 a_14_12# out 0.0678f
-C10 gnd a_14_12# 0.01816f
-C11 b a 0.13761f
-C12 a vdd 0.19654f
-C13 b vdd 0.11718f
-C14 gnd 0 0.26862f **FLOATING
-C15 out 0 0.47085f **FLOATING
-C16 b 0 0.85235f **FLOATING
-C17 a_14_12# 0 0.4192f **FLOATING
-C18 a 0 0.54695f **FLOATING
-C19 vdd 0 4.93742f **FLOATING
+C3 b gnd 0.00107f
+C4 out vdd 0.01621f
+C5 a vdd 0.19654f
+C6 a out 0.01823f
+C7 b a_14_12# 0.17765f
+C8 b vdd 0.11718f
+C9 out b 0.1364f
+C10 a b 0.13761f
+C11 a_14_12# gnd 0.01816f
+C12 out gnd 0
+C13 a gnd 0.00266f
+C14 gnd 0 0.26862f 
+C15 out 0 0.47085f 
+C16 b 0 0.85235f 
+C17 a_14_12# 0 0.4192f 
+C18 a 0 0.54695f 
+C19 vdd 0 4.93742f 

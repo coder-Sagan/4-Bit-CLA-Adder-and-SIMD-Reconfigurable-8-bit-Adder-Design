@@ -3,11 +3,12 @@
 .include cla_or.sp
 
 * 1. Carry-Gating Cell: cin1 = cout0 AND (NOT simd_mode)
-*    Built hierarchically from Part-I leaf cells (inv_cell + nand2 + inv_cell)
+*    Built hierarchically from Part-I leaf cells (inv_1x + nand2 + inv_2x)
+*    Xinv_out is sized at 2X (40L/20L) to drive Xcla1's ~340L cin1 fanout
 .subckt simd_gating_cell cin1 cout0 simd_mode vdd_node gnd_node
     Xinv_ctrl simd_b simd_mode       vdd_node gnd_node inv_cell WI={minW}
     Xnand     cin1_b cout0    simd_b vdd_node gnd_node nand2    WI={minW}
-    Xinv_out  cin1   cin1_b          vdd_node gnd_node inv_cell WI={minW}
+    Xinv_out  cin1   cin1_b          vdd_node gnd_node inv_cell WI={2*minW}
 .ends simd_gating_cell
 
 

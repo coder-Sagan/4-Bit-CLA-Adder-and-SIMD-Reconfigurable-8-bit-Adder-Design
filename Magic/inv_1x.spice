@@ -2,8 +2,16 @@
 
 .option scale=90n
 
-M1000 out in vdd vdd pfet w=20 l=2
+M1000 out in vdd vdd CMOSP w=20 l=2
 +  ad=100p pd=50u as=100p ps=50u
-M1001 out in gnd Gnd nfet w=10 l=2
+M1001 out in gnd Gnd CMOSN w=10 l=2
 +  ad=50p pd=30u as=50p ps=30u
-C0 vdd 0 2.12226f **FLOATING
+C0 out gnd 0.02092f
+C1 in gnd 0.00226f
+C2 out vdd 0.02947f
+C3 in out 0.03872f
+C4 in vdd 0.02072f
+C5 gnd 0 0.12662f 
+C6 out 0 0.16889f 
+C7 in 0 0.32633f 
+C8 vdd 0 2.12226f 

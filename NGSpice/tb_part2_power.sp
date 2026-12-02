@@ -5,12 +5,13 @@
 .param SUPPLY = 1.8
 .param TRF    = 30p
 
-* Pre-Layout Measured Delays & TCLK (tsetup = 74ps, thold = 0ps)
-* (Update these 4 values with post-layout numbers after Magic extraction)
+* Update TPD_*_VAL from tb_part2_delay.sp (and post-layout values after extraction)
+.param TSETUP       = 74p
+.param THOLD        = 0p
 .param TPD_BASE_VAL = 0.57468n
-.param TPD_M0_VAL   = 0.70449n
-.param TPD_M1_VAL   = 0.54273n
-.param TCLK         = 0.77849n
+.param TPD_M0_VAL   = 0.63631n
+.param TPD_M1_VAL   = 0.54263n
+.param TCLK         = {TPD_M0_VAL + TSETUP + THOLD}
 
 .global gnd
 Vdd_base vdd_base gnd 'SUPPLY'
@@ -20,26 +21,50 @@ Vdd_m1   vdd_m1   gnd 'SUPPLY'
 Vmode0 mode0 gnd 0
 Vmode1 mode1 gnd 'SUPPLY'
 
-* 10-Cycle Switching Vectors (Identical across all 3 circuits)
-Va7 a7 gnd PWL(0 0 {2*TCLK} 0 {2*TCLK+TRF} 1.8 {4*TCLK} 1.8 {4*TCLK+TRF} 0 {5*TCLK} 0 {5*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {7*TCLK} 0 {7*TCLK+TRF} 1.8 {8*TCLK} 1.8 {8*TCLK+TRF} 0)
-Va6 a6 gnd PWL(0 0 {2*TCLK} 0 {2*TCLK+TRF} 1.8 {4*TCLK} 1.8 {4*TCLK+TRF} 0 {5*TCLK} 0 {5*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {7*TCLK} 0 {7*TCLK+TRF} 1.8 {8*TCLK} 1.8 {8*TCLK+TRF} 0)
-Va5 a5 gnd PWL(0 0 {2*TCLK} 0 {2*TCLK+TRF} 1.8 {4*TCLK} 1.8 {4*TCLK+TRF} 0 {5*TCLK} 0 {5*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {7*TCLK} 0 {7*TCLK+TRF} 1.8 {10*TCLK} 1.8 {10*TCLK+TRF} 0)
-Va4 a4 gnd PWL(0 0 {2*TCLK} 0 {2*TCLK+TRF} 1.8 {4*TCLK} 1.8 {4*TCLK+TRF} 0 {5*TCLK} 0 {5*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {7*TCLK} 0 {7*TCLK+TRF} 1.8 {10*TCLK} 1.8 {10*TCLK+TRF} 0)
-Va3 a3 gnd PWL(0 0 {2*TCLK} 0 {2*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {7*TCLK} 0 {7*TCLK+TRF} 1.8 {9*TCLK} 1.8 {9*TCLK+TRF} 0)
-Va2 a2 gnd PWL(0 0 {2*TCLK} 0 {2*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {7*TCLK} 0 {7*TCLK+TRF} 1.8 {9*TCLK} 1.8 {9*TCLK+TRF} 0)
-Va1 a1 gnd PWL(0 0 {2*TCLK} 0 {2*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {7*TCLK} 0 {7*TCLK+TRF} 1.8 {10*TCLK} 1.8 {10*TCLK+TRF} 0)
-Va0 a0 gnd PWL(0 0 {2*TCLK} 0 {2*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {7*TCLK} 0 {7*TCLK+TRF} 1.8 {10*TCLK} 1.8 {10*TCLK+TRF} 0)
+* 10 Active Switching Cycles (1*TCLK to 11*TCLK) — Identical across all 3 circuits
+* Guaranteed full-rail settling at f_max with 6 full inter-block carry (c4_low) toggles:
+*  Init (0..1T):  A=0x00, B=0x00, Cin=0 -> S=0x00
+*  Cyc 1 (1T):    A=0xFF, B=0x00, Cin=0 -> S=0xFF (c4=0)
+*  Cyc 2 (2T):    A=0xFF, B=0x00, Cin=1 -> S=0x00 (c4=1, full 8-bit carry ripple)
+*  Cyc 3 (3T):    A=0xFF, B=0x00, Cin=0 -> S=0xFF (c4=0, full 8-bit carry ripple)
+*  Cyc 4 (4T):    A=0xFF, B=0x00, Cin=1 -> S=0x00 (c4=1, full 8-bit carry ripple)
+*  Cyc 5 (5T):    A=0x0F, B=0xF0, Cin=0 -> S=0xFF (c4=0, complementary nibble swap)
+*  Cyc 6 (6T):    A=0x0F, B=0xF0, Cin=1 -> S=0x00 (c4=1, full 8-bit carry ripple)
+*  Cyc 7 (7T):    A=0x0F, B=0xF0, Cin=0 -> S=0xFF (c4=0, full 8-bit carry ripple)
+*  Cyc 8 (8T):    A=0xAA, B=0x55, Cin=0 -> S=0xFF (c4=0, alternating bit toggle)
+*  Cyc 9 (9T):    A=0xAA, B=0x55, Cin=1 -> S=0x00 (c4=1, full 8-bit carry ripple)
+*  Cyc 10 (10T):  A=0xAA, B=0x55, Cin=0 -> S=0xFF (c4=0, full 8-bit carry ripple)
 
-Vb7 b7 gnd PWL(0 0 {5*TCLK} 0 {5*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {8*TCLK} 0 {8*TCLK+TRF} 1.8 {10*TCLK} 1.8 {10*TCLK+TRF} 0)
-Vb6 b6 gnd PWL(0 0 {5*TCLK} 0 {5*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {8*TCLK} 0 {8*TCLK+TRF} 1.8 {10*TCLK} 1.8 {10*TCLK+TRF} 0)
-Vb5 b5 gnd PWL(0 0 {5*TCLK} 0 {5*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {8*TCLK} 0 {8*TCLK+TRF} 1.8 {9*TCLK} 1.8 {9*TCLK+TRF} 0)
-Vb4 b4 gnd PWL(0 0 {5*TCLK} 0 {5*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {8*TCLK} 0 {8*TCLK+TRF} 1.8 {9*TCLK} 1.8 {9*TCLK+TRF} 0)
-Vb3 b3 gnd PWL(0 0 {5*TCLK} 0 {5*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {9*TCLK} 0 {9*TCLK+TRF} 1.8 {10*TCLK} 1.8 {10*TCLK+TRF} 0)
-Vb2 b2 gnd PWL(0 0 {5*TCLK} 0 {5*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {9*TCLK} 0 {9*TCLK+TRF} 1.8 {10*TCLK} 1.8 {10*TCLK+TRF} 0)
-Vb1 b1 gnd PWL(0 0 {5*TCLK} 0 {5*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0)
-Vb0 b0 gnd PWL(0 0 {4*TCLK} 0 {4*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {7*TCLK} 0 {7*TCLK+TRF} 1.8 {8*TCLK} 1.8 {8*TCLK+TRF} 0)
+* Input A[7:0]: 0x00 -> (1T) 0xFF -> (5T) 0x0F -> (8T) 0xAA
+Va7 a7 gnd PWL(0 0  {1*TCLK} 0 {1*TCLK+TRF} {SUPPLY}  {5*TCLK} {SUPPLY} {5*TCLK+TRF} 0  {8*TCLK} 0 {8*TCLK+TRF} {SUPPLY})
+Va6 a6 gnd PWL(0 0  {1*TCLK} 0 {1*TCLK+TRF} {SUPPLY}  {5*TCLK} {SUPPLY} {5*TCLK+TRF} 0)
+Va5 a5 gnd PWL(0 0  {1*TCLK} 0 {1*TCLK+TRF} {SUPPLY}  {5*TCLK} {SUPPLY} {5*TCLK+TRF} 0  {8*TCLK} 0 {8*TCLK+TRF} {SUPPLY})
+Va4 a4 gnd PWL(0 0  {1*TCLK} 0 {1*TCLK+TRF} {SUPPLY}  {5*TCLK} {SUPPLY} {5*TCLK+TRF} 0)
+Va3 a3 gnd PWL(0 0  {1*TCLK} 0 {1*TCLK+TRF} {SUPPLY})
+Va2 a2 gnd PWL(0 0  {1*TCLK} 0 {1*TCLK+TRF} {SUPPLY}  {8*TCLK} {SUPPLY} {8*TCLK+TRF} 0)
+Va1 a1 gnd PWL(0 0  {1*TCLK} 0 {1*TCLK+TRF} {SUPPLY})
+Va0 a0 gnd PWL(0 0  {1*TCLK} 0 {1*TCLK+TRF} {SUPPLY}  {8*TCLK} {SUPPLY} {8*TCLK+TRF} 0)
 
-Vcin cin0 gnd PWL(0 0 {2*TCLK} 0 {2*TCLK+TRF} 1.8 {3*TCLK} 1.8 {3*TCLK+TRF} 0 {5*TCLK} 0 {5*TCLK+TRF} 1.8 {6*TCLK} 1.8 {6*TCLK+TRF} 0 {8*TCLK} 0 {8*TCLK+TRF} 1.8 {10*TCLK} 1.8 {10*TCLK+TRF} 0)
+* Input B[7:0]: 0x00 -> (5T) 0xF0 -> (8T) 0x55
+Vb7 b7 gnd PWL(0 0  {5*TCLK} 0 {5*TCLK+TRF} {SUPPLY}  {8*TCLK} {SUPPLY} {8*TCLK+TRF} 0)
+Vb6 b6 gnd PWL(0 0  {5*TCLK} 0 {5*TCLK+TRF} {SUPPLY})
+Vb5 b5 gnd PWL(0 0  {5*TCLK} 0 {5*TCLK+TRF} {SUPPLY}  {8*TCLK} {SUPPLY} {8*TCLK+TRF} 0)
+Vb4 b4 gnd PWL(0 0  {5*TCLK} 0 {5*TCLK+TRF} {SUPPLY})
+Vb3 b3 gnd 0
+Vb2 b2 gnd PWL(0 0  {8*TCLK} 0 {8*TCLK+TRF} {SUPPLY})
+Vb1 b1 gnd 0
+Vb0 b0 gnd PWL(0 0  {8*TCLK} 0 {8*TCLK+TRF} {SUPPLY})
+
+* Input Cin0
+Vcin cin0 gnd PWL(0 0
++ {2*TCLK} 0 {2*TCLK+TRF} {SUPPLY}
++ {3*TCLK} {SUPPLY} {3*TCLK+TRF} 0
++ {4*TCLK} 0 {4*TCLK+TRF} {SUPPLY}
++ {5*TCLK} {SUPPLY} {5*TCLK+TRF} 0
++ {6*TCLK} 0 {6*TCLK+TRF} {SUPPLY}
++ {7*TCLK} {SUPPLY} {7*TCLK+TRF} 0
++ {9*TCLK} 0 {9*TCLK+TRF} {SUPPLY}
++ {10*TCLK} {SUPPLY} {10*TCLK+TRF} 0)
 
 * Instantiate all three circuits on isolated 1.8V supplies
 Xbase sb0 sb1 sb2 sb3 sb4 sb5 sb6 sb7 cb8
@@ -74,7 +99,7 @@ set color0=white
 set color1=black
 set hcopypscolor=1
 
-* 1. Separate Supply Currents (Parentheses prevent NGSPICE from subtracting them)
+* 1. Separate Supply Currents
 set curplottitle="Sagan Krishna Gupta-2025102102-Part2-Q4b-10Cycle-Supply-Currents"
 plot (-vdd_base#branch) (-vdd_m0#branch) (-vdd_m1#branch)
 hardcopy part2_power_currents.eps (-vdd_base#branch) (-vdd_m0#branch) (-vdd_m1#branch)

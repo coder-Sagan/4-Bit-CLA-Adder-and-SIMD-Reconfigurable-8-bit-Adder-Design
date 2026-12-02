@@ -2,24 +2,72 @@
 
 .option scale=90n
 
-M1000 vdd d a_8_60# vdd pfet w=60 l=2
+M1000 vdd d a_8_60# vdd CMOSP w=60 l=2
 +  ad=0.24n pd=68u as=0.3n ps=0.13m
-M1001 a_8_60# e vdd vdd pfet w=60 l=2
+M1001 a_8_60# e vdd vdd CMOSP w=60 l=2
 +  ad=0.24n pd=68u as=0.24n ps=68u
-M1002 a_15_12# d a_8_12# Gnd nfet w=30 l=2
+M1002 a_15_12# d a_8_12# Gnd CMOSN w=30 l=2
 +  ad=0.12n pd=38u as=0.15n ps=70u
-M1003 a_35_60# c a_8_60# vdd pfet w=60 l=2
+M1003 a_35_60# c a_8_60# vdd CMOSP w=60 l=2
 +  ad=0.18n pd=68u as=0.24n ps=68u
-M1004 gnd e a_15_12# Gnd nfet w=30 l=2
+M1004 gnd e a_15_12# Gnd CMOSN w=30 l=2
 +  ad=90p pd=38u as=0.12n ps=38u
-M1005 out a a_35_60# vdd pfet w=60 l=2
+M1005 out a a_35_60# vdd CMOSP w=60 l=2
 +  ad=0.3n pd=0.13m as=0.3n ps=0.13m
-M1006 vdd b a_35_60# vdd pfet w=30 l=2
+M1006 vdd b a_35_60# vdd CMOSP w=30 l=2
 +  ad=0.15n pd=70u as=0.18n ps=68u
-M1007 a_8_12# c gnd Gnd nfet w=15 l=2
+M1007 a_8_12# c gnd Gnd CMOSN w=15 l=2
 +  ad=90p pd=38u as=90p ps=38u
-M1008 gnd a out Gnd nfet w=10 l=2
+M1008 gnd a out Gnd CMOSN w=10 l=2
 +  ad=50p pd=30u as=0.11n ps=44u
-M1009 out b a_8_12# Gnd nfet w=30 l=2
+M1009 out b a_8_12# Gnd CMOSN w=30 l=2
 +  ad=0.11n pd=44u as=90p ps=38u
-C0 vdd 0 6.12154f **FLOATING
+C0 a_8_60# vdd 0.01619f
+C1 c out 0.00849f
+C2 out gnd 0
+C3 c b 0.19017f
+C4 a c 0.06511f
+C5 b gnd 0
+C6 a gnd 0.00226f
+C7 c vdd 0.01976f
+C8 c a_8_12# 0.0082f
+C9 a_8_12# gnd 0.0355f
+C10 a_35_60# out 0.03718f
+C11 d vdd 0.02104f
+C12 a_35_60# b 0.00567f
+C13 c a_8_60# 0
+C14 d a_8_12# 0.00564f
+C15 a a_35_60# 0
+C16 a_35_60# vdd 0.03723f
+C17 e vdd 0.0483f
+C18 a_8_12# e 0.0055f
+C19 d a_8_60# 0.0055f
+C20 c gnd 0.00226f
+C21 a_35_60# a_8_60# 0
+C22 a_8_60# e 0.00564f
+C23 a_8_12# a_15_12# 0.01498f
+C24 d gnd 0
+C25 c a_35_60# 0
+C26 c e 0.01165f
+C27 gnd e 0.00226f
+C28 out b 0.0638f
+C29 a out 0.07588f
+C30 a b 0.00752f
+C31 out vdd 0.01325f
+C32 d e 0.08643f
+C33 out a_8_12# 0.05213f
+C34 b vdd 0.05528f
+C35 a vdd 0.01966f
+C36 b a_8_12# 0.00121f
+C37 a_15_12# gnd 0
+C38 gnd 0 0.33905f 
+C39 a_8_12# 0 0.07884f 
+C40 out 0 0.70741f 
+C41 b 0 0.19661f 
+C42 a_35_60# 0 0.03976f 
+C43 a_8_60# 0 0.05237f 
+C44 a 0 0.3086f 
+C45 c 0 0.34235f 
+C46 e 0 0.19872f 
+C47 d 0 0.19974f 
+C48 vdd 0 6.12154f 

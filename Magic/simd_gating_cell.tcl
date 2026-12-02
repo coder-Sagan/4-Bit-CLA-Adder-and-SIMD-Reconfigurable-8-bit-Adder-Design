@@ -1,102 +1,148 @@
-cat << 'EOF' > simd_gating_cell.tcl
-# Part-II Circuit 1: Carry-Gating Cell (cin1 = cout0 & ~simd_mode)
-# Leaf cells: inv_1x (24x135) + nand2 (36x135) + inv_1x (24x135)
-
-# 1. Place leaf cells aligned to y=1..7 (gnd) and y=127..133 (vdd)
+# ==============================================================================
+# Part-II Cell: simd_gating_cell  cin1 = cout0 AND (NOT simd_mode)
+# Exact Match to simd_cla8.sp: inv_1x (20L/10L) + nand2 (20L/20L) + inv_2x (40L/20L)
+# Optimal Euler Path: simd_mode - simd_b - cout0 - cin1_b (0 PUN breaks, 1 PDN break)
+# Standard Cell Pitch: X = 0..58, Y = 0..135 | GND Y = 1..7, VDD Y = 127..133 | DRC = 0
+# Technology: SCN6M_DEEP.09.tech27 (lambda = 0.09 um)
+# ==============================================================================
+cellname rename (UNNAMED) simd_gating_cell
 box 0 0 0 0
-getcell inv_1x
-identify Xinv_ctrl
 
-box 44 0 44 0
-getcell nand2
-identify Xnand
-
-box 98 0 98 0
-getcell inv_1x
-identify Xinv_out
-
-# 2. Unify N-Well and Power Rails across all 3 cells
-box -4 54 126 135
+# 1. N-Well & Power Rails with Well/Substrate Taps
+box 0 54 58 135
 paint nwell
 
-box -4 127 126 133
+box 0 127 58 133
+paint metal1
+box 3 128 7 132
+paint nsc
+
+box 0 1 58 7
+paint metal1
+box 3 2 7 6
+paint psc
+
+# 2. Continuous Stepped PMOS Diffusion (0 breaks: Mp_ctrl=20L, Mp1=20L, Mp2=20L, Mp_out=40L)
+#    5L full-width overhang to left of Gate 4 (x=45 -> step at x=40 >= 4L Mosis #3.4)
+box 8 60 40 80
+paint pdiff
+box 40 60 52 100
+paint pdiff
+
+# 3. NMOS Diffusions (1 theoretical-minimum 4L break at x=36..40: Mn_ctrl=10L, Mn2/Mn1/Mn_out=20L)
+#    4L full-width overhang to left of Gate 2 (x=21 -> step at x=17; 2L clear of Gate 1 poly #3.5)
+box 8 12 17 22
+paint ndiff
+box 17 12 36 32
+paint ndiff
+box 40 12 52 32
+paint ndiff
+
+# 4. Vertical Polysilicon Gates (L = 2L, >= 6L fet-to-fet spacing Mosis #3.2.a)
+#    G1=simd_mode (13..15), G2=simd_b (21..23), G3=cout0 (29..31), G4=cin1_b (45..47)
+box 13 9 15 110
+paint poly
+box 21 9 23 83
+paint poly
+box 29 9 31 110
+paint poly
+box 45 9 47 103
+paint poly
+
+# 5. PMOS Diffusion Contacts (4L x 4L, >= 1L from gates Mosis #6.4)
+box 8 68 12 72
+paint pdcontact
+box 16 68 20 72
+paint pdcontact
+box 24 68 28 72
+paint pdcontact
+box 40 78 44 82
+paint pdcontact
+box 48 78 52 82
+paint pdcontact
+
+# 6. NMOS Diffusion Contacts (internal series node n1 at x=23..29 left uncontacted)
+box 8 15 12 19
+paint ndcontact
+box 16 15 20 19
+paint ndcontact
+box 32 20 36 24
+paint ndcontact
+box 40 15 44 19
+paint ndcontact
+box 48 20 52 24
+paint ndcontact
+
+# 7. Power Connections (VDD & GND Straps)
+box 16 68 20 127
+paint metal1
+box 40 78 44 127
+paint metal1
+box 16 6 20 19
+paint metal1
+box 40 6 44 19
 paint metal1
 
-box -4 1 126 7
+# 8. Internal Net 'simd_b' (Mp_ctrl/Mn_ctrl drains -> G2 polycontact at x=20..24, 5L clear of G1/G3)
+box 8 15 12 72
+paint metal1
+box 20 46 24 50
+paint polycontact
+box 8 46 24 50
 paint metal1
 
-# 3. Route Input: simd_mode -> Xinv_ctrl/in (x=0..7, y=36..40) on metal1
-box -4 36 4 40
+# 9. Internal Net 'cin1_b' (Mp1/Mp2 drain + Mn1 drain -> G4 polycontact at x=41..45)
+box 24 55 28 72
+paint metal1
+box 24 55 36 59
+paint metal1
+box 32 20 36 59
+paint metal1
+box 41 46 45 50
+paint polycontact
+box 32 46 45 50
 paint metal1
 
-# 4. Route Internal Net: simd_b (Xinv_ctrl/out -> Xnand/b) on upper metal2
-box 20 36 24 40
+# 10. Input Pin 'simd_mode' (G1 polycontact at x=9..13, exits left on Metal1 at y=106..110)
+box 9 106 13 110
+paint polycontact
+box 0 106 13 110
 paint metal1
+
+# 11. Input Pin 'cout0' (G3 polycontact -> Metal2 bridge over VDD strap -> left pin y=114..119)
+box 28 106 32 110
+paint polycontact
+box 28 106 33 119
+paint metal1
+box 28 114 33 119
 paint m2contact
+box 0 114 33 119
 paint metal2
-
-box 20 36 24 65
-paint metal2
-box 20 61 80 65
-paint metal2
-box 76 53 80 65
-paint metal2
-
-box 76 53 80 57
-paint metal1
+box 1 114 6 119
 paint m2contact
-paint metal2
-
-# 5. Route Input: cout0 -> Xnand/a (x=44..53, y=46..50) on lower metal2
-box -4 20 48 24
-paint metal2
-box 44 20 48 50
-paint metal2
-
-box 44 46 48 50
-paint metal1
-paint m2contact
-paint metal2
-
-# 6. Route Internal Net: cin1_b (Xnand/out -> Xinv_out/in) on metal1
-box 76 37 102 41
+box 0 114 6 119
 paint metal1
 
-# 7. Route Output: cin1 from Xinv_out/out (x=112..122, y=36..40) on metal1
-box 118 36 126 40
+# 12. Output Pin 'cin1' (Mp_out/Mn_out drains -> exits right on Metal1 at y=46..50)
+box 48 20 52 82
+paint metal1
+box 48 46 58 50
 paint metal1
 
-# 8. Place Root Labels (valid compass directions) and Promote to Ports
-box -4 36 0 40
-label simd_mode w metal1
-port simd_mode make 1
+# 13. Pin Labels on Metal1
+box 29 130 29 130
+label vdd
+box 29 4 29 4
+label gnd
+box 2 108 2 108
+label simd_mode
+box 2 116 2 116
+label cout0
+box 56 48 56 48
+label cin1
 
-box -4 20 0 24
-label cout0 w metal2
-port cout0 make 2
-
-box 122 36 126 40
-label cin1 e metal1
-port cin1 make 3
-
-box 48 127 52 133
-label vdd n metal1
-port vdd make 4
-
-box 48 1 52 7
-label gnd s metal1
-port gnd make 5
-
-port check
-
-# 9. Save, DRC Check, and Post-Layout Extraction
-save simd_gating_cell
+box 0 0 58 135
+view
 drc check
 drc catchup
-drc count
-extract all
-ext2spice cthresh 0
-ext2spice subcircuit top on
-ext2spice
-quit -noprompt
-EOF
+save simd_gating_cell.mag

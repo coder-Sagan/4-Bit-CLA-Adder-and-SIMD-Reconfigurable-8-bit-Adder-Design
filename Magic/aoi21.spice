@@ -2,16 +2,42 @@
 
 .option scale=90n
 
-M1000 out c a_8_60# vdd pfet w=40 l=2
+M1000 out c a_8_60# vdd CMOSP w=40 l=2
 +  ad=0.2n pd=90u as=0.12n ps=46u
-M1001 vdd a a_8_60# vdd pfet w=40 l=2
+M1001 vdd a a_8_60# vdd CMOSP w=40 l=2
 +  ad=0.12n pd=46u as=0.2n ps=90u
-M1002 out c gnd Gnd nfet w=10 l=2
+M1002 out c gnd Gnd CMOSN w=10 l=2
 +  ad=50p pd=30u as=55p ps=26u
-M1003 a_15_12# a out Gnd nfet w=20 l=2
+M1003 a_15_12# a out Gnd CMOSN w=20 l=2
 +  ad=60p pd=26u as=100p ps=50u
-M1004 a_8_60# b vdd vdd pfet w=40 l=2
+M1004 a_8_60# b vdd vdd CMOSP w=40 l=2
 +  ad=0.12n pd=46u as=0.12n ps=46u
-M1005 gnd b a_15_12# Gnd nfet w=20 l=2
+M1005 gnd b a_15_12# Gnd CMOSN w=20 l=2
 +  ad=55p pd=26u as=60p ps=26u
-C0 vdd 0 3.93422f **FLOATING
+C0 gnd c 0.00226f
+C1 b a 0.06421f
+C2 out vdd 0.00889f
+C3 gnd a_15_12# 0
+C4 vdd c 0.05577f
+C5 a_8_60# a 0.0055f
+C6 out b 0.00744f
+C7 b c 0.15037f
+C8 gnd b 0.00226f
+C9 out a_8_60# 0.02117f
+C10 a_8_60# c 0
+C11 out a 0.03056f
+C12 b vdd 0.1148f
+C13 gnd a 0
+C14 a_8_60# vdd 0.01319f
+C15 out c 0.01849f
+C16 a vdd 0.02169f
+C17 a_8_60# b 0.0055f
+C18 gnd out 0.02132f
+C19 out a_15_12# 0
+C20 gnd 0 0.21184f 
+C21 out 0 0.31027f 
+C22 a_8_60# 0 0.04267f 
+C23 c 0 0.241f 
+C24 b 0 0.15915f 
+C25 a 0 0.20737f 
+C26 vdd 0 3.93422f 

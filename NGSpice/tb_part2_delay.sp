@@ -32,7 +32,7 @@ Vb0 b0 gnd 0
 
 Vcin cin0 gnd pulse 0 'SUPPLY' 1n 'TRF' 'TRF' 2n 4n
 
-* Mode-1 Upper-Nibble Worst-Case Vector (Cin1=0, so carry starts at bit 4: B4=1, A[7:5]=111, A4 toggles)
+* Mode-1 Upper-Nibble Worst-Case Vector (Cin1=0 -> carry generated at bit 4: B4=1, A[7:5]=111, A4 toggles)
 Vb4_m1 b4_m1 gnd 'SUPPLY'
 Va4_m1 a4_m1 gnd pulse 0 'SUPPLY' 1n 'TRF' 'TRF' 2n 4n
 
@@ -50,26 +50,40 @@ Xsimd1 s0_m1 s1_m1 s2_m1 s3_m1 s4_m1 s5_m1 s6_m1 s7_m1 c8_m1 c4_m1
 
 .tran 1p 4.5n
 
-* Baseline Delay (Cin0 -> S7)
-.measure tran tpd_base_hl TRIG v(cin0) VAL='SUPPLY/2' RISE=1 TARG v(sb7) VAL='SUPPLY/2' FALL=1
-.measure tran tpd_base_lh TRIG v(cin0) VAL='SUPPLY/2' FALL=1 TARG v(sb7) VAL='SUPPLY/2' RISE=1
-.measure tran tpd_base    param='max(tpd_base_hl, tpd_base_lh)'
+* 1. Baseline Delay (Cin0 -> S7 & C8)
+.measure tran tpd_base_s7_hl TRIG v(cin0) VAL='SUPPLY/2' RISE=1 TARG v(sb7) VAL='SUPPLY/2' FALL=1
+.measure tran tpd_base_s7_lh TRIG v(cin0) VAL='SUPPLY/2' FALL=1 TARG v(sb7) VAL='SUPPLY/2' RISE=1
+.measure tran tpd_base_c8_lh TRIG v(cin0) VAL='SUPPLY/2' RISE=1 TARG v(cb8) VAL='SUPPLY/2' RISE=1
+.measure tran tpd_base_c8_hl TRIG v(cin0) VAL='SUPPLY/2' FALL=1 TARG v(cb8) VAL='SUPPLY/2' FALL=1
+.measure tran tpd_base       param='max(max(tpd_base_s7_hl, tpd_base_s7_lh), max(tpd_base_c8_lh, tpd_base_c8_hl))'
 
-* SIMD Mode-0 Delay (Cin0 -> S7)
-.measure tran tpd_m0_hl   TRIG v(cin0) VAL='SUPPLY/2' RISE=1 TARG v(s7_m0) VAL='SUPPLY/2' FALL=1
-.measure tran tpd_m0_lh   TRIG v(cin0) VAL='SUPPLY/2' FALL=1 TARG v(s7_m0) VAL='SUPPLY/2' RISE=1
-.measure tran tpd_m0      param='max(tpd_m0_hl, tpd_m0_lh)'
+* 2. SIMD Mode-0 Delay (Cin0 -> S7 & C8)
+.measure tran tpd_m0_s7_hl   TRIG v(cin0) VAL='SUPPLY/2' RISE=1 TARG v(s7_m0) VAL='SUPPLY/2' FALL=1
+.measure tran tpd_m0_s7_lh   TRIG v(cin0) VAL='SUPPLY/2' FALL=1 TARG v(s7_m0) VAL='SUPPLY/2' RISE=1
+.measure tran tpd_m0_c8_lh   TRIG v(cin0) VAL='SUPPLY/2' RISE=1 TARG v(c8_m0) VAL='SUPPLY/2' RISE=1
+.measure tran tpd_m0_c8_hl   TRIG v(cin0) VAL='SUPPLY/2' FALL=1 TARG v(c8_m0) VAL='SUPPLY/2' FALL=1
+.measure tran tpd_m0         param='max(max(tpd_m0_s7_hl, tpd_m0_s7_lh), max(tpd_m0_c8_lh, tpd_m0_c8_hl))'
 
-* SIMD Mode-1 Delay: max(Lower nibble Cin0->S3, Upper nibble A4->S7)
-.measure tran tpd_m1_low_hl  TRIG v(cin0)  VAL='SUPPLY/2' RISE=1 TARG v(s3_m1) VAL='SUPPLY/2' FALL=1
-.measure tran tpd_m1_low_lh  TRIG v(cin0)  VAL='SUPPLY/2' FALL=1 TARG v(s3_m1) VAL='SUPPLY/2' RISE=1
-.measure tran tpd_m1_high_hl TRIG v(a4_m1) VAL='SUPPLY/2' RISE=1 TARG v(s7_m1) VAL='SUPPLY/2' FALL=1
-.measure tran tpd_m1_high_lh TRIG v(a4_m1) VAL='SUPPLY/2' FALL=1 TARG v(s7_m1) VAL='SUPPLY/2' RISE=1
-.measure tran tpd_m1         param='max(max(tpd_m1_low_hl, tpd_m1_low_lh), max(tpd_m1_high_hl, tpd_m1_high_lh))'
+* 3. SIMD Mode-1 Delay (Lower nibble Cin0->S3/C4 and Upper nibble A4->S7/C8)
+.measure tran tpd_m1_low_s3_hl  TRIG v(cin0)  VAL='SUPPLY/2' RISE=1 TARG v(s3_m1) VAL='SUPPLY/2' FALL=1
+.measure tran tpd_m1_low_s3_lh  TRIG v(cin0)  VAL='SUPPLY/2' FALL=1 TARG v(s3_m1) VAL='SUPPLY/2' RISE=1
+.measure tran tpd_m1_low_c4_lh  TRIG v(cin0)  VAL='SUPPLY/2' RISE=1 TARG v(c4_m1) VAL='SUPPLY/2' RISE=1
+.measure tran tpd_m1_low_c4_hl  TRIG v(cin0)  VAL='SUPPLY/2' FALL=1 TARG v(c4_m1) VAL='SUPPLY/2' FALL=1
+.measure tran tpd_m1_low        param='max(max(tpd_m1_low_s3_hl, tpd_m1_low_s3_lh), max(tpd_m1_low_c4_lh, tpd_m1_low_c4_hl))'
 
-* Delay Penalty (Mode 0 vs Baseline)
-.measure tran delta_tpd      param='tpd_m0 - tpd_base'
-.measure tran delay_pen_pct  param='((tpd_m0 - tpd_base) / tpd_base) * 100'
+.measure tran tpd_m1_high_s7_hl TRIG v(a4_m1) VAL='SUPPLY/2' RISE=1 TARG v(s7_m1) VAL='SUPPLY/2' FALL=1
+.measure tran tpd_m1_high_s7_lh TRIG v(a4_m1) VAL='SUPPLY/2' FALL=1 TARG v(s7_m1) VAL='SUPPLY/2' RISE=1
+.measure tran tpd_m1_high_c8_lh TRIG v(a4_m1) VAL='SUPPLY/2' RISE=1 TARG v(c8_m1) VAL='SUPPLY/2' RISE=1
+.measure tran tpd_m1_high_c8_hl TRIG v(a4_m1) VAL='SUPPLY/2' FALL=1 TARG v(c8_m1) VAL='SUPPLY/2' FALL=1
+.measure tran tpd_m1_high       param='max(max(tpd_m1_high_s7_hl, tpd_m1_high_s7_lh), max(tpd_m1_high_c8_lh, tpd_m1_high_c8_hl))'
+
+.measure tran tpd_m1            param='max(tpd_m1_low, tpd_m1_high)'
+
+* 4. Delay Penalty (Q4a specific Cin0 0->1 to S7 AND overall worst-case max)
+.measure tran delta_tpd_rise     param='tpd_m0_s7_hl - tpd_base_s7_hl'
+.measure tran delay_pen_rise_pct param='((tpd_m0_s7_hl - tpd_base_s7_hl) / tpd_base_s7_hl) * 100'
+.measure tran delta_tpd_max      param='tpd_m0 - tpd_base'
+.measure tran delay_pen_max_pct  param='((tpd_m0 - tpd_base) / tpd_base) * 100'
 
 .control
 run
