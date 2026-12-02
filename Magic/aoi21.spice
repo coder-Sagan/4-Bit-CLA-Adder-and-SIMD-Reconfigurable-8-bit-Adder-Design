@@ -1,0 +1,17 @@
+* SPICE3 file created from aoi21.ext - technology: scmos
+
+.option scale=90n
+
+M1000 out c a_8_60# vdd pfet w=40 l=2
++  ad=0.2n pd=90u as=0.12n ps=46u
+M1001 vdd a a_8_60# vdd pfet w=40 l=2
++  ad=0.12n pd=46u as=0.2n ps=90u
+M1002 out c gnd Gnd nfet w=10 l=2
++  ad=50p pd=30u as=55p ps=26u
+M1003 a_15_12# a out Gnd nfet w=20 l=2
++  ad=60p pd=26u as=100p ps=50u
+M1004 a_8_60# b vdd vdd pfet w=40 l=2
++  ad=0.12n pd=46u as=0.12n ps=46u
+M1005 gnd b a_15_12# Gnd nfet w=20 l=2
++  ad=55p pd=26u as=60p ps=26u
+C0 vdd 0 3.93422f **FLOATING

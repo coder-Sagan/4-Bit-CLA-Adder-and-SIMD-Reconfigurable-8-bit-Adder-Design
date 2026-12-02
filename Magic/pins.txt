@@ -1,0 +1,73 @@
+=== inv_1x.mag ===
+<< nwell >>
+rect 0 54 24 135
+rlabel metal1 12 130 12 130 5 vdd
+rlabel metal1 12 4 12 4 1 gnd
+rlabel metal1 2 38 2 38 3 in
+rlabel metal1 22 38 22 38 7 out
+=== inv_2x.mag ===
+<< nwell >>
+rect 0 54 24 135
+rlabel metal1 12 130 12 130 5 vdd
+rlabel metal1 12 4 12 4 1 gnd
+rlabel metal1 2 46 2 46 3 in
+rlabel metal1 22 46 22 46 7 out
+=== inv_skew.mag ===
+<< nwell >>
+rect 0 54 24 135
+rlabel metal1 12 130 12 130 5 vdd
+rlabel metal1 12 4 12 4 1 gnd
+rlabel metal1 2 48 2 48 3 in
+rlabel metal1 22 48 22 48 7 out
+=== nand2.mag ===
+<< nwell >>
+rect 0 54 36 135
+rlabel metal1 18 130 18 130 5 vdd
+rlabel metal1 18 4 18 4 1 gnd
+rlabel metal1 2 48 2 48 3 a
+rlabel metal1 34 55 34 55 7 b
+rlabel metal1 34 39 34 39 7 out
+=== nor2.mag ===
+<< nwell >>
+rect 0 54 38 135
+rlabel metal1 19 130 19 130 5 vdd
+rlabel metal1 19 4 19 4 1 gnd
+rlabel metal1 2 48 2 48 3 a
+rlabel metal1 36 108 36 108 7 b
+rlabel metal1 36 40 36 40 7 out
+=== aoi21.mag ===
+<< nwell >>
+rect 0 54 46 135
+rlabel metal1 23 130 23 130 5 vdd
+rlabel metal1 23 4 23 4 1 gnd
+rlabel metal1 2 48 2 48 3 a
+rlabel metal1 44 113 44 113 7 b
+rlabel metal1 44 105 44 105 7 c
+rlabel metal1 44 39 44 39 7 out
+=== carry_gate.mag ===
+<< nwell >>
+rect 0 54 72 135
+rlabel metal1 36 130 36 130 5 vdd
+rlabel metal1 36 4 36 4 1 gnd
+rlabel metal1 2 47 2 47 3 d
+rlabel metal1 2 55 2 55 3 e
+rlabel metal1 70 47 70 47 7 c
+rlabel metal1 70 55 70 55 7 b
+rlabel metal1 70 39 70 39 7 a
+rlabel metal1 70 31 70 31 7 out
+=== xor2.mag ===
+<< nwell >>
+rect 0 54 58 135
+rlabel metal1 29 130 29 130 5 vdd
+rlabel metal1 29 4 29 4 1 gnd
+rlabel metal1 2 51 2 51 3 a
+rlabel metal2 2 59 2 59 3 b
+rlabel metal1 56 53 56 53 7 out
+=== tspc_dff.mag ===
+<< nwell >>
+rect 0 54 115 135
+rlabel metal1 57 130 57 130 5 vdd
+rlabel metal1 57 4 57 4 1 gnd
+rlabel metal1 2 51 2 51 3 d
+rlabel m2contact 2 116 2 116 3 clk
+rlabel metal1 113 53 113 53 7 q

@@ -1,0 +1,1551 @@
+* SPICE3 file created from part1_full_cla.ext - technology: scmos
+
+.option scale=90n
+
+M1000 sum0_ld sum0 vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=100p ps=50u
+M1001 sum0_ld sum0 gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=50p ps=30u
+M1002 sum1_ld sum1 vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=12.86n ps=6.046m
+M1003 sum1_ld sum1 gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=6.66n ps=3.714m
+M1004 Xdff_b0/a_52_12# clk Xdff_b0/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=39p ps=19u
+M1005 Xdff_b0/a_17_12# b0 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=30p ps=22u
+M1006 Xdff_b0/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=30p ps=22u
+M1007 Xdff_b0/a_17_61# b0 vdd vdd CMOSP w=20 l=2
++  ad=60p pd=26u as=100p ps=50u
+M1008 Xdff_b0/a_74_12# Xdff_b0/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=24p pd=14u as=40p ps=26u
+M1009 Xdff_b0/a_74_61# Xdff_b0/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=80p ps=42u
+M1010 Xcla/b0 Xdff_b0/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=50p ps=30u
+M1011 Xdff_b0/a_17_12# clk Xdff_b0/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=60p ps=26u
+M1012 Xdff_b0/a_74_61# clk Xdff_b0/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=24p ps=14u
+M1013 Xcla/b0 Xdff_b0/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.16n pd=56u as=100p ps=50u
+M1014 Xdff_b0/a_43_12# Xdff_b0/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=39p pd=19u as=60p ps=34u
+M1015 sum2_ld sum2 vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1016 sum2_ld sum2 gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=0 ps=0
+M1017 Xdff_b1/a_52_12# clk Xdff_b1/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1018 Xdff_b1/a_17_12# b1 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1019 Xdff_b1/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1020 Xdff_b1/a_17_61# b1 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1021 Xdff_b1/a_74_12# Xdff_b1/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1022 Xdff_b1/a_74_61# Xdff_b1/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1023 Xcla/b1 Xdff_b1/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=0.14n pd=68u as=0 ps=0
+M1024 Xdff_b1/a_17_12# clk Xdff_b1/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1025 Xdff_b1/a_74_61# clk Xdff_b1/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1026 Xcla/b1 Xdff_b1/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.34n pd=0.128m as=0 ps=0
+M1027 Xdff_b1/a_43_12# Xdff_b1/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1028 Xdff_a0/a_52_12# clk Xdff_a0/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1029 Xdff_a0/a_17_12# a0 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1030 Xdff_a0/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1031 Xdff_a0/a_17_61# a0 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1032 Xdff_a0/a_74_12# Xdff_a0/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1033 Xdff_a0/a_74_61# Xdff_a0/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1034 Xcla/a0 Xdff_a0/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0 ps=0
+M1035 Xdff_a0/a_17_12# clk Xdff_a0/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1036 Xdff_a0/a_74_61# clk Xdff_a0/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1037 Xcla/a0 Xdff_a0/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.34n pd=0.128m as=0 ps=0
+M1038 Xdff_a0/a_43_12# Xdff_a0/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1039 sum3_ld sum3 vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1040 sum3_ld sum3 gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=0 ps=0
+M1041 Xdff_b2/a_52_12# clk Xdff_b2/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1042 Xdff_b2/a_17_12# b2 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1043 Xdff_b2/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1044 Xdff_b2/a_17_61# b2 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1045 Xdff_b2/a_74_12# Xdff_b2/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1046 Xdff_b2/a_74_61# Xdff_b2/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1047 Xcla/b2 Xdff_b2/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=0.14n pd=68u as=0 ps=0
+M1048 Xdff_b2/a_17_12# clk Xdff_b2/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1049 Xdff_b2/a_74_61# clk Xdff_b2/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1050 Xcla/b2 Xdff_b2/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.34n pd=0.128m as=0 ps=0
+M1051 Xdff_b2/a_43_12# Xdff_b2/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1052 Xdff_a1/a_52_12# clk Xdff_a1/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1053 Xdff_a1/a_17_12# a1 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1054 Xdff_a1/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1055 Xdff_a1/a_17_61# a1 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1056 Xdff_a1/a_74_12# Xdff_a1/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1057 Xdff_a1/a_74_61# Xdff_a1/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1058 Xcla/a1 Xdff_a1/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0 ps=0
+M1059 Xdff_a1/a_17_12# clk Xdff_a1/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1060 Xdff_a1/a_74_61# clk Xdff_a1/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1061 Xcla/a1 Xdff_a1/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.34n pd=0.128m as=0 ps=0
+M1062 Xdff_a1/a_43_12# Xdff_a1/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1063 Xdff_c4/a_52_12# clk Xdff_c4/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1064 Xdff_c4/a_17_12# Xcla/c4 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1065 Xdff_c4/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1066 Xdff_c4/a_17_61# Xcla/c4 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1067 Xdff_c4/a_74_12# Xdff_c4/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1068 Xdff_c4/a_74_61# Xdff_c4/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1069 cout Xdff_c4/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0 ps=0
+M1070 Xdff_c4/a_17_12# clk Xdff_c4/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1071 Xdff_c4/a_74_61# clk Xdff_c4/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1072 cout Xdff_c4/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.16n pd=56u as=0 ps=0
+M1073 Xdff_c4/a_43_12# Xdff_c4/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1074 Xdff_a2/a_52_12# clk Xdff_a2/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1075 Xdff_a2/a_17_12# a2 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1076 Xdff_a2/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1077 Xdff_a2/a_17_61# a2 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1078 Xdff_a2/a_74_12# Xdff_a2/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1079 Xdff_a2/a_74_61# Xdff_a2/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1080 Xcla/a2 Xdff_a2/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0 ps=0
+M1081 Xdff_a2/a_17_12# clk Xdff_a2/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1082 Xdff_a2/a_74_61# clk Xdff_a2/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1083 Xcla/a2 Xdff_a2/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.34n pd=0.128m as=0 ps=0
+M1084 Xdff_a2/a_43_12# Xdff_a2/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1085 Xdff_b3/a_52_12# clk Xdff_b3/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1086 Xdff_b3/a_17_12# b3 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1087 Xdff_b3/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1088 Xdff_b3/a_17_61# b3 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1089 Xdff_b3/a_74_12# Xdff_b3/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1090 Xdff_b3/a_74_61# Xdff_b3/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1091 Xcla/b3 Xdff_b3/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=0.14n pd=68u as=0 ps=0
+M1092 Xdff_b3/a_17_12# clk Xdff_b3/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1093 Xdff_b3/a_74_61# clk Xdff_b3/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1094 Xcla/b3 Xdff_b3/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.34n pd=0.128m as=0 ps=0
+M1095 Xdff_b3/a_43_12# Xdff_b3/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1096 Xdff_a3/a_52_12# clk Xdff_a3/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1097 Xdff_a3/a_17_12# a3 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1098 Xdff_a3/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1099 Xdff_a3/a_17_61# a3 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1100 Xdff_a3/a_74_12# Xdff_a3/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1101 Xdff_a3/a_74_61# Xdff_a3/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1102 Xcla/a3 Xdff_a3/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0 ps=0
+M1103 Xdff_a3/a_17_12# clk Xdff_a3/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1104 Xdff_a3/a_74_61# clk Xdff_a3/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1105 Xcla/a3 Xdff_a3/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.34n pd=0.128m as=0 ps=0
+M1106 Xdff_a3/a_43_12# Xdff_a3/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1107 cout_ld cout vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1108 cout_ld cout gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=0 ps=0
+M1109 Xcla/Xc1/in Xcla/Xg0/out Xcla/Xc1_b/a_8_60# vdd CMOSP w=40 l=2
++  ad=0.2n pd=90u as=0.12n ps=46u
+M1110 vdd Xcla/c0 Xcla/Xc1_b/a_8_60# vdd CMOSP w=40 l=2
++  ad=0.12n pd=46u as=0.2n ps=90u
+M1111 Xcla/Xc1/in Xcla/Xg0/out gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=55p ps=26u
+M1112 Xcla/Xc1_b/a_15_12# Xcla/c0 Xcla/Xc1/in Gnd CMOSN w=20 l=2
++  ad=60p pd=26u as=100p ps=50u
+M1113 Xcla/Xc1_b/a_8_60# Xcla/Xc1_b/b vdd vdd CMOSP w=40 l=2
++  ad=0.12n pd=46u as=0.12n ps=46u
+M1114 gnd Xcla/Xc1_b/b Xcla/Xc1_b/a_15_12# Gnd CMOSN w=20 l=2
++  ad=55p pd=26u as=60p ps=26u
+M1115 Xcla/Xp01/in Xcla/Xp01_b/a vdd vdd CMOSP w=20 l=2
++  ad=60p pd=26u as=100p ps=50u
+M1116 Xcla/Xp01_b/a_15_12# Xcla/Xp01_b/a Xcla/Xp01/in Gnd CMOSN w=20 l=2
++  ad=60p pd=26u as=100p ps=50u
+M1117 vdd Xcla/Xc1_b/b Xcla/Xp01/in vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=60p ps=26u
+M1118 gnd Xcla/Xc1_b/b Xcla/Xp01_b/a_15_12# Gnd CMOSN w=20 l=2
++  ad=100p pd=50u as=60p ps=26u
+M1119 Xcla/Xs0/a Xcla/c0 Xcla/s0 vdd CMOSP w=30 l=2
++  ad=0.18n pd=72u as=0.12n ps=38u
+M1120 Xcla/Xs0/a_14_12# Xcla/Xs0/a gnd Gnd CMOSN w=20 l=2
++  ad=0.14n pd=54u as=100p ps=50u
+M1121 Xcla/Xs0/a_14_12# Xcla/Xs0/a vdd vdd CMOSP w=40 l=2
++  ad=0.28n pd=94u as=0.2n ps=90u
+M1122 Xcla/s0 Xcla/Xs0/a_14_12# Xcla/c0 Gnd CMOSN w=10 l=2
++  ad=40p pd=18u as=60p ps=32u
+M1123 Xcla/s0 Xcla/Xs0/a Xcla/c0 vdd CMOSP w=30 l=2
++  ad=0.12n pd=38u as=0.18n ps=72u
+M1124 Xcla/Xs0/a_14_12# Xcla/c0 Xcla/s0 Gnd CMOSN w=10 l=2
++  ad=60p pd=32u as=40p ps=18u
+M1125 Xcla/Xg3/in Xcla/a3 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1126 Xcla/Xg3_b/a_15_12# Xcla/a3 Xcla/Xg3/in Gnd CMOSN w=20 l=2
++  ad=0.12n pd=52u as=100p ps=50u
+M1127 vdd Xcla/b3 Xcla/Xg3/in vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1128 gnd Xcla/b3 Xcla/Xg3_b/a_15_12# Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1129 Xcla/Xpor3_b/a_15_60# Xcla/a3 vdd vdd CMOSP w=40 l=2
++  ad=0.12n pd=46u as=0.2n ps=90u
+M1130 Xcla/Xpor3/in Xcla/a3 gnd Gnd CMOSN w=10 l=2
++  ad=30p pd=16u as=50p ps=30u
+M1131 Xcla/Xpor3/in Xcla/b3 Xcla/Xpor3_b/a_15_60# vdd CMOSP w=40 l=2
++  ad=0.2n pd=90u as=0.12n ps=46u
+M1132 gnd Xcla/b3 Xcla/Xpor3/in Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=30p ps=16u
+M1133 Xcla/Xs1/a Xcla/Xs1/b Xcla/s1 vdd CMOSP w=30 l=2
++  ad=0.42n pd=0.148m as=0.24n ps=76u
+M1134 Xcla/Xs1/a_14_12# Xcla/Xs1/a gnd Gnd CMOSN w=20 l=2
++  ad=0.2n pd=86u as=0 ps=0
+M1135 Xcla/Xs1/a_14_12# Xcla/Xs1/a vdd vdd CMOSP w=40 l=2
++  ad=0.28n pd=94u as=0 ps=0
+M1136 Xcla/s1 Xcla/Xs1/a_14_12# Xcla/Xs1/b Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0.11n ps=62u
+M1137 Xcla/s1 Xcla/Xs1/a Xcla/Xs1/b vdd CMOSP w=30 l=2
++  ad=0 pd=0 as=0.28n ps=0.122m
+M1138 Xcla/Xs1/a_14_12# Xcla/Xs1/b Xcla/s1 Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1139 Xcla/Xs3/a Xcla/Xs3/b Xcla/s3 vdd CMOSP w=30 l=2
++  ad=0.42n pd=0.148m as=0.24n ps=76u
+M1140 Xcla/Xs3/a_14_12# Xcla/Xs3/a gnd Gnd CMOSN w=20 l=2
++  ad=0.2n pd=86u as=0 ps=0
+M1141 Xcla/Xs3/a_14_12# Xcla/Xs3/a vdd vdd CMOSP w=40 l=2
++  ad=0.28n pd=94u as=0 ps=0
+M1142 Xcla/s3 Xcla/Xs3/a_14_12# Xcla/Xs3/b Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0.18n ps=90u
+M1143 Xcla/s3 Xcla/Xs3/a Xcla/Xs3/b vdd CMOSP w=30 l=2
++  ad=0 pd=0 as=0.33n ps=0.142m
+M1144 Xcla/Xs3/a_14_12# Xcla/Xs3/b Xcla/s3 Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1145 Xcla/Xs2/a Xcla/Xs2/b Xcla/s2 vdd CMOSP w=30 l=2
++  ad=0.42n pd=0.148m as=0.24n ps=76u
+M1146 Xcla/Xs2/a_14_12# Xcla/Xs2/a gnd Gnd CMOSN w=20 l=2
++  ad=0.2n pd=86u as=0 ps=0
+M1147 Xcla/Xs2/a_14_12# Xcla/Xs2/a vdd vdd CMOSP w=40 l=2
++  ad=0.28n pd=94u as=0 ps=0
+M1148 Xcla/s2 Xcla/Xs2/a_14_12# Xcla/Xs2/b Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0.16n ps=82u
+M1149 Xcla/s2 Xcla/Xs2/a Xcla/Xs2/b vdd CMOSP w=30 l=2
++  ad=0 pd=0 as=0.38n ps=0.162m
+M1150 Xcla/Xs2/a_14_12# Xcla/Xs2/b Xcla/s2 Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1151 Xcla/a0 Xcla/b0 Xcla/Xs0/a vdd CMOSP w=30 l=2
++  ad=0 pd=0 as=0.42n ps=0.148m
+M1152 Xcla/Xp0/a_14_12# Xcla/a0 gnd Gnd CMOSN w=20 l=2
++  ad=0.2n pd=86u as=0 ps=0
+M1153 Xcla/Xp0/a_14_12# Xcla/a0 vdd vdd CMOSP w=40 l=2
++  ad=0.28n pd=94u as=0 ps=0
+M1154 Xcla/Xs0/a Xcla/Xp0/a_14_12# Xcla/b0 Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0.14n ps=68u
+M1155 Xcla/Xs0/a Xcla/a0 Xcla/b0 vdd CMOSP w=30 l=2
++  ad=0 pd=0 as=0.34n ps=0.128m
+M1156 Xcla/Xp0/a_14_12# Xcla/b0 Xcla/Xs0/a Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1157 Xcla/a1 Xcla/b1 Xcla/Xs1/a vdd CMOSP w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1158 Xcla/Xp1/a_14_12# Xcla/a1 gnd Gnd CMOSN w=20 l=2
++  ad=0.2n pd=86u as=0 ps=0
+M1159 Xcla/Xp1/a_14_12# Xcla/a1 vdd vdd CMOSP w=40 l=2
++  ad=0.28n pd=94u as=0 ps=0
+M1160 Xcla/Xs1/a Xcla/Xp1/a_14_12# Xcla/b1 Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0 ps=0
+M1161 Xcla/Xs1/a Xcla/a1 Xcla/b1 vdd CMOSP w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1162 Xcla/Xp1/a_14_12# Xcla/b1 Xcla/Xs1/a Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1163 vdd Xcla/c0 Xcla/Xc4_b/a_8_60# vdd CMOSP w=60 l=2
++  ad=0.24n pd=68u as=0.3n ps=0.13m
+M1164 Xcla/Xc4_b/a_8_60# Xcla/Xc4_b/e vdd vdd CMOSP w=60 l=2
++  ad=0.24n pd=68u as=0.24n ps=68u
+M1165 Xcla/Xc4_b/a_15_12# Xcla/c0 Xcla/Xc4_b/a_8_12# Gnd CMOSN w=30 l=2
++  ad=0.12n pd=38u as=0.15n ps=70u
+M1166 Xcla/Xc4_b/a_35_60# Xcla/Xc4_b/c Xcla/Xc4_b/a_8_60# vdd CMOSP w=60 l=2
++  ad=0.18n pd=68u as=0.24n ps=68u
+M1167 gnd Xcla/Xc4_b/e Xcla/Xc4_b/a_15_12# Gnd CMOSN w=30 l=2
++  ad=90p pd=38u as=0.12n ps=38u
+M1168 Xcla/Xc4/in Xcla/Xc4_b/a Xcla/Xc4_b/a_35_60# vdd CMOSP w=60 l=2
++  ad=0.3n pd=0.13m as=0.3n ps=0.13m
+M1169 vdd Xcla/Xc4_b/b Xcla/Xc4_b/a_35_60# vdd CMOSP w=30 l=2
++  ad=0.15n pd=70u as=0.18n ps=68u
+M1170 Xcla/Xc4_b/a_8_12# Xcla/Xc4_b/c gnd Gnd CMOSN w=15 l=2
++  ad=90p pd=38u as=90p ps=38u
+M1171 gnd Xcla/Xc4_b/a Xcla/Xc4/in Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=0.11n ps=44u
+M1172 Xcla/Xc4/in Xcla/Xc4_b/b Xcla/Xc4_b/a_8_12# Gnd CMOSN w=30 l=2
++  ad=0.11n pd=44u as=90p ps=38u
+M1173 Xcla/Xg1/in Xcla/a1 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1174 Xcla/Xg1_b/a_15_12# Xcla/a1 Xcla/Xg1/in Gnd CMOSN w=20 l=2
++  ad=0.12n pd=52u as=100p ps=50u
+M1175 vdd Xcla/b1 Xcla/Xg1/in vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1176 gnd Xcla/b1 Xcla/Xg1_b/a_15_12# Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1177 Xcla/Xpor1_b/a_15_60# Xcla/a1 vdd vdd CMOSP w=40 l=2
++  ad=0.24n pd=92u as=0 ps=0
+M1178 Xcla/Xpor1/in Xcla/a1 gnd Gnd CMOSN w=10 l=2
++  ad=60p pd=32u as=0 ps=0
+M1179 Xcla/Xpor1/in Xcla/b1 Xcla/Xpor1_b/a_15_60# vdd CMOSP w=40 l=2
++  ad=0.2n pd=90u as=0 ps=0
+M1180 gnd Xcla/b1 Xcla/Xpor1/in Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1181 Xcla/a2 Xcla/b2 Xcla/Xs2/a vdd CMOSP w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1182 Xcla/Xp2/a_14_12# Xcla/a2 gnd Gnd CMOSN w=20 l=2
++  ad=0.2n pd=86u as=0 ps=0
+M1183 Xcla/Xp2/a_14_12# Xcla/a2 vdd vdd CMOSP w=40 l=2
++  ad=0.28n pd=94u as=0 ps=0
+M1184 Xcla/Xs2/a Xcla/Xp2/a_14_12# Xcla/b2 Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0 ps=0
+M1185 Xcla/Xs2/a Xcla/a2 Xcla/b2 vdd CMOSP w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1186 Xcla/Xp2/a_14_12# Xcla/b2 Xcla/Xs2/a Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1187 Xcla/a3 Xcla/b3 Xcla/Xs3/a vdd CMOSP w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1188 Xcla/Xp3/a_14_12# Xcla/a3 gnd Gnd CMOSN w=20 l=2
++  ad=0.2n pd=86u as=0 ps=0
+M1189 Xcla/Xp3/a_14_12# Xcla/a3 vdd vdd CMOSP w=40 l=2
++  ad=0.28n pd=94u as=0 ps=0
+M1190 Xcla/Xs3/a Xcla/Xp3/a_14_12# Xcla/b3 Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0 ps=0
+M1191 Xcla/Xs3/a Xcla/a3 Xcla/b3 vdd CMOSP w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1192 Xcla/Xp3/a_14_12# Xcla/b3 Xcla/Xs3/a Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1193 Xcla/Xc2/in Xcla/Xc4_b/c Xcla/Xc2_b/a_8_60# vdd CMOSP w=40 l=2
++  ad=0.2n pd=90u as=0.44n ps=0.182m
+M1194 vdd Xcla/c0 Xcla/Xc2_b/a_8_60# vdd CMOSP w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1195 Xcla/Xc2/in Xcla/Xc4_b/c gnd Gnd CMOSN w=10 l=2
++  ad=0.15n pd=80u as=0 ps=0
+M1196 Xcla/Xc2_b/a_15_12# Xcla/c0 Xcla/Xc2/in Gnd CMOSN w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1197 Xcla/Xc2_b/a_8_60# Xcla/Xc4_b/e vdd vdd CMOSP w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1198 gnd Xcla/Xc4_b/e Xcla/Xc2_b/a_15_12# Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1199 Xcla/Xg23/in Xcla/Xg3/out Xcla/Xg23_b/a_8_60# vdd CMOSP w=40 l=2
++  ad=0.2n pd=90u as=0.44n ps=0.182m
+M1200 vdd Xcla/Xp23_b/a Xcla/Xg23_b/a_8_60# vdd CMOSP w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1201 Xcla/Xg23/in Xcla/Xg3/out gnd Gnd CMOSN w=10 l=2
++  ad=0.15n pd=80u as=0 ps=0
+M1202 Xcla/Xg23_b/a_15_12# Xcla/Xp23_b/a Xcla/Xg23/in Gnd CMOSN w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1203 Xcla/Xg23_b/a_8_60# Xcla/Xg2/out vdd vdd CMOSP w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1204 gnd Xcla/Xg2/out Xcla/Xg23_b/a_15_12# Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1205 Xcla/Xg0/out Xcla/Xg0/in vdd vdd CMOSP w=40 l=2
++  ad=0.2n pd=90u as=0.2n ps=90u
+M1206 Xcla/Xg0/out Xcla/Xg0/in gnd Gnd CMOSN w=20 l=2
++  ad=100p pd=50u as=100p ps=50u
+M1207 Xcla/Xg1/out Xcla/Xg1/in vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1208 Xcla/Xg1/out Xcla/Xg1/in gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=0 ps=0
+M1209 Xcla/Xg2/out Xcla/Xg2/in vdd vdd CMOSP w=40 l=2
++  ad=0.2n pd=90u as=0 ps=0
+M1210 Xcla/Xg2/out Xcla/Xg2/in gnd Gnd CMOSN w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1211 Xcla/Xg3/out Xcla/Xg3/in vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1212 Xcla/Xg3/out Xcla/Xg3/in gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=0 ps=0
+M1213 Xcla/Xs1/b Xcla/Xc1/in vdd vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1214 Xcla/Xs1/b Xcla/Xc1/in gnd Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1215 Xcla/Xs2/b Xcla/Xc2/in vdd vdd CMOSP w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1216 Xcla/Xs2/b Xcla/Xc2/in gnd Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1217 Xcla/Xs3/b Xcla/Xc3/in vdd vdd CMOSP w=30 l=2
++  ad=0.15n pd=70u as=0.15n ps=70u
+M1218 Xcla/Xs3/b Xcla/Xc3/in gnd Gnd CMOSN w=24 l=2
++  ad=0.12n pd=58u as=0.12n ps=58u
+M1219 Xcla/c4 Xcla/Xc4/in vdd vdd CMOSP w=30 l=2
++  ad=0.15n pd=70u as=0 ps=0
+M1220 Xcla/c4 Xcla/Xc4/in gnd Gnd CMOSN w=24 l=2
++  ad=0.12n pd=58u as=0 ps=0
+M1221 Xcla/Xp23/in Xcla/Xp23_b/a vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1222 Xcla/Xp23_b/a_15_12# Xcla/Xp23_b/a Xcla/Xp23/in Gnd CMOSN w=20 l=2
++  ad=0.12n pd=52u as=100p ps=50u
+M1223 vdd Xcla/Xc3_b/b Xcla/Xp23/in vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1224 gnd Xcla/Xc3_b/b Xcla/Xp23_b/a_15_12# Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1225 Xcla/Xc1_b/b Xcla/Xpor0/in vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1226 Xcla/Xc1_b/b Xcla/Xpor0/in gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=0 ps=0
+M1227 Xcla/Xp01_b/a Xcla/Xpor1/in vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1228 Xcla/Xp01_b/a Xcla/Xpor1/in gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=0 ps=0
+M1229 Xcla/Xpor2_b/a_15_60# Xcla/a2 vdd vdd CMOSP w=40 l=2
++  ad=0.24n pd=92u as=0 ps=0
+M1230 Xcla/Xpor2/in Xcla/a2 gnd Gnd CMOSN w=10 l=2
++  ad=60p pd=32u as=0 ps=0
+M1231 Xcla/Xpor2/in Xcla/b2 Xcla/Xpor2_b/a_15_60# vdd CMOSP w=40 l=2
++  ad=0.2n pd=90u as=0 ps=0
+M1232 gnd Xcla/b2 Xcla/Xpor2/in Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1233 Xcla/Xc4_b/c Xcla/Xg01/in vdd vdd CMOSP w=40 l=2
++  ad=0.2n pd=90u as=0 ps=0
+M1234 Xcla/Xc4_b/c Xcla/Xg01/in gnd Gnd CMOSN w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1235 Xcla/Xg2/in Xcla/a2 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1236 Xcla/Xg2_b/a_15_12# Xcla/a2 Xcla/Xg2/in Gnd CMOSN w=20 l=2
++  ad=0.12n pd=52u as=100p ps=50u
+M1237 vdd Xcla/b2 Xcla/Xg2/in vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1238 gnd Xcla/b2 Xcla/Xg2_b/a_15_12# Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1239 Xcla/Xc4_b/a Xcla/Xg23/in vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1240 Xcla/Xc4_b/a Xcla/Xg23/in gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=0 ps=0
+M1241 Xcla/Xc3_b/b Xcla/Xpor2/in vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1242 Xcla/Xc3_b/b Xcla/Xpor2/in gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=0 ps=0
+M1243 Xcla/Xp23_b/a Xcla/Xpor3/in vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1244 Xcla/Xp23_b/a Xcla/Xpor3/in gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=0 ps=0
+M1245 Xcla/Xg0/in Xcla/a0 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1246 Xcla/Xg0_b/a_15_12# Xcla/a0 Xcla/Xg0/in Gnd CMOSN w=20 l=2
++  ad=0.12n pd=52u as=100p ps=50u
+M1247 vdd Xcla/b0 Xcla/Xg0/in vdd CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1248 gnd Xcla/b0 Xcla/Xg0_b/a_15_12# Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1249 Xcla/Xpor0_b/a_15_60# Xcla/a0 vdd vdd CMOSP w=40 l=2
++  ad=0.24n pd=92u as=0 ps=0
+M1250 Xcla/Xpor0/in Xcla/a0 gnd Gnd CMOSN w=10 l=2
++  ad=60p pd=32u as=0 ps=0
+M1251 Xcla/Xpor0/in Xcla/b0 Xcla/Xpor0_b/a_15_60# vdd CMOSP w=40 l=2
++  ad=0.2n pd=90u as=0 ps=0
+M1252 gnd Xcla/b0 Xcla/Xpor0/in Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1253 vdd Xcla/c0 Xcla/Xc3_b/a_8_60# vdd CMOSP w=60 l=2
++  ad=0 pd=0 as=0.78n ps=0.266m
+M1254 Xcla/Xc3_b/a_8_60# Xcla/Xc4_b/e vdd vdd CMOSP w=60 l=2
++  ad=0 pd=0 as=0 ps=0
+M1255 Xcla/Xc3_b/a_15_12# Xcla/c0 Xcla/Xc3_b/a_8_12# Gnd CMOSN w=30 l=2
++  ad=0.24n pd=76u as=0.33n ps=0.146m
+M1256 Xcla/Xc3_b/a_35_60# Xcla/Xc4_b/c Xcla/Xc3_b/a_8_60# vdd CMOSP w=60 l=2
++  ad=0.66n pd=0.266m as=0 ps=0
+M1257 gnd Xcla/Xc4_b/e Xcla/Xc3_b/a_15_12# Gnd CMOSN w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1258 Xcla/Xc3/in Xcla/Xg2/out Xcla/Xc3_b/a_35_60# vdd CMOSP w=60 l=2
++  ad=0.3n pd=0.13m as=0 ps=0
+M1259 vdd Xcla/Xc3_b/b Xcla/Xc3_b/a_35_60# vdd CMOSP w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1260 Xcla/Xc3_b/a_8_12# Xcla/Xc4_b/c gnd Gnd CMOSN w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1261 gnd Xcla/Xg2/out Xcla/Xc3/in Gnd CMOSN w=10 l=2
++  ad=0 pd=0 as=0.22n ps=88u
+M1262 Xcla/Xc3/in Xcla/Xc3_b/b Xcla/Xc3_b/a_8_12# Gnd CMOSN w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1263 Xcla/Xg01/in Xcla/Xg1/out Xcla/Xg01_b/a_8_60# vdd CMOSP w=40 l=2
++  ad=0.2n pd=90u as=0.44n ps=0.182m
+M1264 vdd Xcla/Xp01_b/a Xcla/Xg01_b/a_8_60# vdd CMOSP w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1265 Xcla/Xg01/in Xcla/Xg1/out gnd Gnd CMOSN w=10 l=2
++  ad=0.15n pd=80u as=0 ps=0
+M1266 Xcla/Xg01_b/a_15_12# Xcla/Xp01_b/a Xcla/Xg01/in Gnd CMOSN w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1267 Xcla/Xg01_b/a_8_60# Xcla/Xg0/out vdd vdd CMOSP w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1268 gnd Xcla/Xg0/out Xcla/Xg01_b/a_15_12# Gnd CMOSN w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1269 Xcla/Xc4_b/e Xcla/Xp01/in vdd vdd CMOSP w=40 l=2
++  ad=0.2n pd=90u as=0 ps=0
+M1270 Xcla/Xc4_b/e Xcla/Xp01/in gnd Gnd CMOSN w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1271 Xcla/Xc4_b/b Xcla/Xp23/in vdd vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1272 Xcla/Xc4_b/b Xcla/Xp23/in gnd Gnd CMOSN w=10 l=2
++  ad=50p pd=30u as=0 ps=0
+M1273 Xdff_s0/a_52_12# clk Xdff_s0/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1274 Xdff_s0/a_17_12# Xcla/s0 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1275 Xdff_s0/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1276 Xdff_s0/a_17_61# Xcla/s0 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1277 Xdff_s0/a_74_12# Xdff_s0/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1278 Xdff_s0/a_74_61# Xdff_s0/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1279 sum0 Xdff_s0/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0 ps=0
+M1280 Xdff_s0/a_17_12# clk Xdff_s0/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1281 Xdff_s0/a_74_61# clk Xdff_s0/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1282 sum0 Xdff_s0/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.16n pd=56u as=0 ps=0
+M1283 Xdff_s0/a_43_12# Xdff_s0/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1284 Xdff_s1/a_52_12# clk Xdff_s1/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1285 Xdff_s1/a_17_12# Xcla/s1 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1286 Xdff_s1/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1287 Xdff_s1/a_17_61# Xcla/s1 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1288 Xdff_s1/a_74_12# Xdff_s1/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1289 Xdff_s1/a_74_61# Xdff_s1/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1290 sum1 Xdff_s1/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0 ps=0
+M1291 Xdff_s1/a_17_12# clk Xdff_s1/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1292 Xdff_s1/a_74_61# clk Xdff_s1/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1293 sum1 Xdff_s1/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.16n pd=56u as=0 ps=0
+M1294 Xdff_s1/a_43_12# Xdff_s1/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1295 Xdff_s2/a_52_12# clk Xdff_s2/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1296 Xdff_s2/a_17_12# Xcla/s2 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1297 Xdff_s2/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1298 Xdff_s2/a_17_61# Xcla/s2 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1299 Xdff_s2/a_74_12# Xdff_s2/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1300 Xdff_s2/a_74_61# Xdff_s2/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1301 sum2 Xdff_s2/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0 ps=0
+M1302 Xdff_s2/a_17_12# clk Xdff_s2/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1303 Xdff_s2/a_74_61# clk Xdff_s2/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1304 sum2 Xdff_s2/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.16n pd=56u as=0 ps=0
+M1305 Xdff_s2/a_43_12# Xdff_s2/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1306 Xdff_s3/a_52_12# clk Xdff_s3/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1307 Xdff_s3/a_17_12# Xcla/s3 gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1308 Xdff_s3/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1309 Xdff_s3/a_17_61# Xcla/s3 vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1310 Xdff_s3/a_74_12# Xdff_s3/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1311 Xdff_s3/a_74_61# Xdff_s3/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1312 sum3 Xdff_s3/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=80p pd=36u as=0 ps=0
+M1313 Xdff_s3/a_17_12# clk Xdff_s3/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1314 Xdff_s3/a_74_61# clk Xdff_s3/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1315 sum3 Xdff_s3/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.16n pd=56u as=0 ps=0
+M1316 Xdff_s3/a_43_12# Xdff_s3/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1317 Xdff_cin/a_52_12# clk Xdff_cin/a_43_12# Gnd CMOSN w=10 l=2
++  ad=90p pd=38u as=78p ps=38u
+M1318 Xdff_cin/a_17_12# cin gnd Gnd CMOSN w=6 l=2
++  ad=36p pd=24u as=0 ps=0
+M1319 Xdff_cin/a_52_12# clk vdd vdd CMOSP w=6 l=2
++  ad=30p pd=22u as=0 ps=0
+M1320 Xdff_cin/a_17_61# cin vdd vdd CMOSP w=20 l=2
++  ad=0.12n pd=52u as=0 ps=0
+M1321 Xdff_cin/a_74_12# Xdff_cin/a_52_12# gnd Gnd CMOSN w=8 l=2
++  ad=48p pd=28u as=0 ps=0
+M1322 Xdff_cin/a_74_61# Xdff_cin/a_52_12# vdd vdd CMOSP w=16 l=2
++  ad=80p pd=42u as=0 ps=0
+M1323 Xcla/c0 Xdff_cin/a_74_61# gnd Gnd CMOSN w=10 l=2
++  ad=0.14n pd=68u as=0 ps=0
+M1324 Xdff_cin/a_17_12# clk Xdff_cin/a_17_61# vdd CMOSP w=20 l=2
++  ad=100p pd=50u as=0 ps=0
+M1325 Xdff_cin/a_74_61# clk Xdff_cin/a_74_12# Gnd CMOSN w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1326 Xcla/c0 Xdff_cin/a_74_61# vdd vdd CMOSP w=20 l=2
++  ad=0.34n pd=0.128m as=0 ps=0
+M1327 Xdff_cin/a_43_12# Xdff_cin/a_17_12# gnd Gnd CMOSN w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 Xdff_b3/a_52_12# gnd 0.00927f
+C1 Xcla/c0 Xcla/a1 0.00786f
+C2 Xcla/a2 Xcla/Xc4_b/b 0.00795f
+C3 vdd Xcla/Xp1/a_14_12# 0.02732f
+C4 Xdff_a3/a_17_61# Xdff_a3/a_17_12# 0
+C5 vdd Xdff_s0/a_52_12# 0.0591f
+C6 Xcla/Xp3/a_14_12# Xcla/b3 0.17765f
+C7 Xcla/Xc2_b/a_8_60# Xcla/Xc2/in 0.02117f
+C8 b1 Xdff_b1/a_17_12# 0.03701f
+C9 Xcla/c0 Xcla/Xg0/out 0.01503f
+C10 Xcla/c4 Xcla/Xs3/a_14_12# 0.00834f
+C11 Xcla/Xpor0_b/a_15_60# Xcla/Xpor0/in 0
+C12 Xcla/b0 gnd 0.04207f
+C13 Xdff_c4/a_52_12# gnd 0.00927f
+C14 vdd Xdff_a0/a_17_61# 0
+C15 Xcla/b0 Xcla/Xp01_b/a 0.00819f
+C16 vdd Xcla/Xp01/in 0.07209f
+C17 Xcla/Xpor0/in gnd 0.05599f
+C18 Xdff_s2/a_17_61# vdd 0
+C19 vdd Xdff_a1/a_74_61# 0.06074f
+C20 Xdff_a1/a_17_61# Xcla/b1 0
+C21 clk Xdff_s0/a_17_12# 0.05762f
+C22 vdd Xcla/Xs3/a_14_12# 0.02732f
+C23 Xdff_a1/a_17_12# gnd 0.03268f
+C24 Xdff_b3/a_17_61# Xdff_b3/a_17_12# 0
+C25 vdd Xcla/Xc4_b/a_35_60# 0.03728f
+C26 vdd Xcla/s2 0.04998f
+C27 vdd b3 0.03355f
+C28 Xcla/c0 Xcla/Xs0/a_14_12# 0.17765f
+C29 vdd Xcla/Xc3_b/a_35_60# 0.03723f
+C30 vdd Xcla/Xc4_b/b 0.12417f
+C31 vdd Xdff_cin/a_52_12# 0.0591f
+C32 Xcla/Xc4_b/c Xcla/Xc4_b/a_8_60# 0.00719f
+C33 Xcla/Xp23/in Xcla/Xc4_b/b 0.03872f
+C34 vdd Xdff_s1/a_74_61# 0.06074f
+C35 Xcla/Xg2/out Xcla/Xc4_b/e 0.00801f
+C36 Xcla/Xc4_b/c Xcla/Xc3_b/a_8_60# 0
+C37 Xcla/c4 Xdff_c4/a_17_12# 0.03701f
+C38 b2 gnd 0.01216f
+C39 Xcla/Xg01/in gnd 0.02398f
+C40 vdd Xdff_b3/a_17_12# 0.01985f
+C41 Xcla/Xp23_b/a Xcla/Xg2/out 0.07268f
+C42 Xcla/Xs0/a_14_12# Xcla/s0 0.0678f
+C43 Xdff_s3/a_52_12# Xdff_s3/a_43_12# 0
+C44 sum2 gnd 0.02481f
+C45 Xcla/Xg0/in Xcla/Xg0_b/a_15_12# 0
+C46 Xcla/a3 gnd 2.99241f
+C47 Xcla/Xc4_b/a_35_60# Xcla/Xc4_b/a 0
+C48 Xcla/Xp01_b/a Xcla/Xg01/in 0.03056f
+C49 Xdff_b0/a_52_12# Xdff_b0/a_43_12# 0
+C50 clk Xdff_s2/a_74_61# 0.01947f
+C51 Xcla/Xc4_b/e Xcla/Xc3_b/b 0.00772f
+C52 Xcla/Xc4_b/b Xcla/Xc4_b/a 0.00895f
+C53 Xcla/a0 Xcla/Xp0/a_14_12# 0.03774f
+C54 Xcla/Xp23_b/a Xcla/Xc3_b/b 0.07239f
+C55 Xdff_a3/a_74_61# gnd 0.03134f
+C56 Xcla/Xg01/in Xcla/Xg01_b/a_15_12# 0
+C57 vdd Xdff_c4/a_17_12# 0.01985f
+C58 Xdff_s1/a_17_12# gnd 0.03268f
+C59 Xcla/Xg0_b/a_15_12# Xcla/c0 0.00317f
+C60 Xdff_s3/a_74_61# gnd 0.03134f
+C61 Xcla/a2 Xcla/Xs2/a 0.01823f
+C62 Xdff_b2/a_17_12# a2 0.00335f
+C63 clk Xdff_b1/a_74_61# 0.01947f
+C64 sum1_ld gnd 0.03132f
+C65 Xcla/a3 Xcla/Xp3/a_14_12# 0.03774f
+C66 Xcla/Xp1/a_14_12# Xcla/a1 0.03774f
+C67 vdd Xdff_a1/a_17_61# 0
+C68 Xcla/b0 Xdff_a0/a_17_12# 0
+C69 Xcla/Xg2/out Xcla/c0 0.00824f
+C70 vdd b0 0.03355f
+C71 Xdff_b2/a_74_61# Xdff_b2/a_74_12# 0
+C72 sum2_ld gnd 0.03132f
+C73 Xcla/s3 Xcla/Xs3/a_14_12# 0.0678f
+C74 Xcla/c0 Xcla/Xc1_b/a_8_60# 0.0055f
+C75 Xcla/Xs2/b Xcla/Xp1/a_14_12# 0.01042f
+C76 Xcla/c0 Xcla/Xc3_b/b 0.00795f
+C77 Xcla/Xc4_b/c Xcla/Xc4/in 0.05378f
+C78 Xdff_a2/a_52_12# Xdff_a2/a_43_12# 0
+C79 vdd Xcla/Xc1_b/b 0.25192f
+C80 Xdff_a3/a_52_12# Xdff_a3/a_43_12# 0
+C81 vdd a2 0.06798f
+C82 Xdff_b0/a_52_12# a0 0.00111f
+C83 Xcla/Xp01/in Xcla/Xg0/out 0
+C84 Xcla/Xc4_b/c Xcla/Xc3/in 0.0315f
+C85 Xcla/c0 Xdff_cin/a_74_61# 0.03125f
+C86 Xdff_s1/a_52_12# Xdff_s1/a_74_61# 0.00339f
+C87 Xdff_a1/a_74_61# Xcla/a1 0.03125f
+C88 Xcla/Xg3/out Xcla/Xg23/in 0.02886f
+C89 Xdff_b3/a_74_61# Xdff_b3/a_74_12# 0
+C90 clk Xcla/b1 0.0126f
+C91 vdd Xdff_a3/a_52_12# 0.0591f
+C92 vdd Xcla/Xs2/a 0.21283f
+C93 Xcla/Xs3/a gnd 0.0028f
+C94 Xdff_a1/a_52_12# Xdff_a1/a_74_61# 0.00339f
+C95 Xdff_b2/a_74_12# gnd 0
+C96 Xcla/Xc4_b/a_8_12# Xcla/Xc4_b/a 0.01736f
+C97 Xcla/Xpor3_b/a_15_60# Xcla/Xpor3/in 0
+C98 clk Xdff_b0/a_52_12# 0.09782f
+C99 a1 Xdff_b1/a_74_61# 0.00388f
+C100 Xdff_s2/a_52_12# Xdff_s2/a_74_61# 0.00339f
+C101 gnd Xcla/Xg3/out 0.0481f
+C102 Xcla/a3 Xcla/b3 2.91558f
+C103 a3 Xdff_a3/a_17_12# 0.03701f
+C104 Xcla/Xs1/b Xcla/Xp0/a_14_12# 0.00369f
+C105 Xcla/Xs2/b Xcla/s2 0.1364f
+C106 Xdff_b2/a_17_12# clk 0.05762f
+C107 Xcla/Xc4_b/c Xcla/Xc2/in 0.02115f
+C108 Xdff_s0/a_17_12# gnd 0.03268f
+C109 Xcla/Xs1/b Xcla/Xs1/a 0.14219f
+C110 Xcla/b0 Xcla/Xpor0/in 0.01824f
+C111 Xcla/c4 clk 0.14939f
+C112 Xcla/a0 gnd 0.0269f
+C113 Xcla/c0 Xcla/Xs0/a 0.15686f
+C114 Xcla/Xp23_b/a_15_12# gnd 0
+C115 Xcla/a2 Xcla/Xg2/in 0.06363f
+C116 Xcla/Xp3/a_14_12# Xcla/Xs3/a 0.0678f
+C117 Xcla/Xc4_b/c gnd 0.05464f
+C118 Xcla/Xs1/a Xcla/b1 0.1364f
+C119 Xdff_a3/a_74_61# Xcla/b3 0
+C120 Xdff_a2/a_52_12# clk 0.09782f
+C121 vdd a0 0.06798f
+C122 Xdff_b1/a_52_12# Xdff_b1/a_74_61# 0.00339f
+C123 Xcla/a0 Xcla/Xp01_b/a 0.00819f
+C124 Xcla/Xs0/a Xcla/s0 0.01823f
+C125 Xcla/Xc1_b/b Xcla/Xc1/in 0.00744f
+C126 Xdff_c4/a_74_61# Xdff_c4/a_74_12# 0
+C127 Xdff_s3/a_17_61# vdd 0
+C128 a1 Xcla/b1 0.01562f
+C129 vdd Xdff_cin/a_17_61# 0
+C130 vdd Xcla/Xc4_b/a_8_60# 0.01627f
+C131 vdd clk 8.99251f
+C132 Xdff_s2/a_74_61# gnd 0.03134f
+C133 vdd Xcla/Xc3_b/a_8_60# 0.01619f
+C134 Xcla/Xg3/in Xcla/Xg3_b/a_15_12# 0
+C135 Xcla/Xpor3/in gnd 0.04403f
+C136 vdd sum1 0.06347f
+C137 Xdff_s0/a_74_12# gnd 0
+C138 a1 Xdff_b1/a_17_61# 0.00318f
+C139 Xcla/c0 Xcla/Xc4_b/e 1.02884f
+C140 Xcla/Xs3/b Xcla/Xp2/a_14_12# 0
+C141 Xdff_s2/a_74_12# gnd 0
+C142 vdd Xcla/Xg2/in 0.07209f
+C143 Xdff_b1/a_74_61# gnd 0.03134f
+C144 vdd cin 0.02429f
+C145 Xdff_a0/a_52_12# Xdff_a0/a_43_12# 0
+C146 clk Xdff_a0/a_52_12# 0.09782f
+C147 Xcla/Xp01_b/a Xcla/Xg01_b/a_8_60# 0.0055f
+C148 Xcla/Xc1_b/a_15_12# gnd 0
+C149 Xcla/Xc4_b/c Xcla/b2 0.00772f
+C150 Xcla/c0 Xcla/Xp01_b/a_15_12# 0.00317f
+C151 vdd Xcla/Xp0/a_14_12# 0.02732f
+C152 Xcla/Xc1_b/b Xcla/Xg0/out 0.54527f
+C153 a3 b3 0.0571f
+C154 vdd Xcla/Xs1/a 0.21276f
+C155 Xdff_c4/a_17_61# Xdff_c4/a_17_12# 0
+C156 Xcla/Xs3/a Xcla/b3 0.1364f
+C157 vdd sum0_ld 0.02947f
+C158 vdd Xdff_s3/a_17_12# 0.01985f
+C159 Xcla/Xg0/in Xcla/c0 0.00466f
+C160 Xcla/Xg2/out Xcla/Xc4_b/b 0.00824f
+C161 Xcla/Xg2/out Xcla/Xc3_b/a_35_60# 0
+C162 Xcla/c4 Xcla/Xc4/in 0.03629f
+C163 sum0_ld sum0 0.04217f
+C164 Xdff_b3/a_17_12# a3 0.00335f
+C165 Xdff_s1/a_43_12# gnd 0
+C166 Xcla/Xs1/b gnd 0.03378f
+C167 vdd a1 0.06798f
+C168 vdd cout 0.06347f
+C169 Xcla/b3 Xcla/Xg3/out 0.01666f
+C170 Xdff_b3/a_74_61# clk 0.01947f
+C171 Xcla/Xs2/b Xcla/Xs2/a 0.14676f
+C172 Xcla/Xc4_b/b Xcla/Xc3_b/b 0.00795f
+C173 Xcla/Xc3_b/b Xcla/Xc3_b/a_35_60# 0.00567f
+C174 Xcla/b1 gnd 0.06443f
+C175 vdd Xcla/Xpor3_b/a_15_60# 0
+C176 Xdff_a3/a_74_61# Xcla/a3 0.03125f
+C177 Xcla/s3 clk 0.08023f
+C178 vdd Xcla/Xc4/in 0.03492f
+C179 Xdff_b0/a_52_12# gnd 0.00927f
+C180 Xcla/c0 Xcla/s0 0.1364f
+C181 Xcla/a2 gnd 0.0271f
+C182 Xdff_cin/a_43_12# Xdff_cin/a_52_12# 0
+C183 Xdff_cin/a_74_61# Xdff_cin/a_52_12# 0.00339f
+C184 Xdff_s1/a_52_12# clk 0.09782f
+C185 Xcla/Xp01_b/a Xcla/b1 0.52914f
+C186 vdd Xcla/Xc3/in 0.03489f
+C187 vdd Xdff_b1/a_52_12# 0.0591f
+C188 vdd Xdff_s2/a_52_12# 0.0591f
+C189 Xdff_c4/a_74_61# clk 0.01947f
+C190 vdd Xdff_b2/a_74_61# 0.06074f
+C191 Xdff_b2/a_17_12# gnd 0.03268f
+C192 Xcla/Xg3/out Xcla/Xg23_b/a_8_60# 0
+C193 Xcla/c4 gnd 0.04037f
+C194 vdd Xcla/Xg23/in 0.0296f
+C195 sum2_ld sum2 0.04217f
+C196 Xcla/Xc4/in Xcla/Xc4_b/a 0.20139f
+C197 Xdff_a1/a_52_12# clk 0.09782f
+C198 Xcla/b3 Xcla/Xpor3/in 0.02942f
+C199 Xdff_a2/a_52_12# gnd 0.00927f
+C200 vdd Xcla/Xpor0_b/a_15_60# 0
+C201 Xcla/a0 Xcla/b0 2.94004f
+C202 Xcla/Xs2/a_14_12# Xcla/s2 0.0678f
+C203 Xcla/Xs1/a Xcla/Xs1/a_14_12# 0.03774f
+C204 vdd Xcla/Xc2/in 0.03067f
+C205 Xdff_a3/a_43_12# gnd 0
+C206 clk b1 0.03937f
+C207 Xdff_b2/a_17_61# Xdff_b2/a_17_12# 0
+C208 vdd sum3_ld 0.05208f
+C209 Xcla/s3 Xdff_s3/a_17_12# 0.03701f
+C210 Xcla/Xc4_b/c Xcla/Xc2_b/a_8_60# 0.00614f
+C211 vdd gnd 0.1708f
+C212 Xcla/a0 Xcla/Xpor0/in 0.00557f
+C213 Xcla/Xc4_b/a Xcla/Xg23/in 0.03872f
+C214 Xcla/c4 Xcla/Xp3/a_14_12# 0.00834f
+C215 Xcla/Xp23/in gnd 0.00262f
+C216 Xcla/a3 Xcla/Xs3/a 0.01823f
+C217 Xcla/a2 Xcla/b2 2.94033f
+C218 Xcla/Xs1/a Xcla/a1 0.01823f
+C219 sum0 gnd 0.02481f
+C220 vdd Xdff_b0/a_17_12# 0.01985f
+C221 Xcla/Xp01/in Xcla/Xc4_b/e 0.03751f
+C222 vdd Xcla/Xp01_b/a 0.10128f
+C223 Xcla/Xc3_b/b Xcla/Xc3_b/a_8_12# 0.00121f
+C224 Xcla/Xc1_b/b Xcla/Xc1_b/a_8_60# 0.0055f
+C225 Xdff_c4/a_74_61# cout 0.03125f
+C226 vdd Xdff_b2/a_17_61# 0
+C227 Xcla/a3 Xcla/Xg3/out 0.01618f
+C228 Xcla/Xs3/b Xcla/Xs3/a_14_12# 0.17765f
+C229 Xcla/Xc4_b/a gnd 0.02369f
+C230 Xdff_a0/a_52_12# gnd 0.00927f
+C231 Xcla/Xpor2/in gnd 0.05599f
+C232 Xcla/Xs2/b Xcla/Xs1/a 0.01033f
+C233 Xcla/Xp01/in Xcla/Xp01_b/a_15_12# 0
+C234 Xdff_a2/a_52_12# Xcla/b2 0
+C235 Xdff_s0/a_52_12# Xdff_s0/a_43_12# 0
+C236 Xcla/Xc4_b/c Xcla/Xg01/in 0.03751f
+C237 vdd Xcla/Xp3/a_14_12# 0.02732f
+C238 Xcla/Xc4_b/e Xcla/Xc4_b/b 0.01061f
+C239 vdd Xdff_a2/a_17_12# 0.01985f
+C240 Xcla/Xg1/out gnd 0.31535f
+C241 a1 b1 0.0571f
+C242 Xdff_cin/a_74_61# Xdff_cin/a_74_12# 0
+C243 Xdff_a1/a_52_12# Xdff_a1/a_43_12# 0
+C244 vdd Xcla/b2 0.36898f
+C245 Xcla/Xp01_b/a Xcla/Xg1/out 0.11682f
+C246 Xcla/Xc1/in gnd 0.03555f
+C247 Xdff_b3/a_74_61# gnd 0.03134f
+C248 Xdff_s2/a_74_61# sum2 0.03125f
+C249 Xcla/c0 Xcla/Xp01/in 0.00466f
+C250 a3 clk 0.06369f
+C251 Xcla/c4 Xcla/b3 0.01684f
+C252 Xcla/b0 Xcla/Xs1/b 0.01295f
+C253 Xcla/Xg01_b/a_8_60# Xcla/Xg01/in 0.02117f
+C254 Xcla/a3 Xcla/Xpor3/in 0.00557f
+C255 Xcla/Xs1/a_14_12# gnd 0.01816f
+C256 vdd Xdff_s2/a_17_12# 0.01985f
+C257 Xcla/s3 gnd 0.01264f
+C258 Xdff_s1/a_52_12# gnd 0.00927f
+C259 Xcla/Xs2/a_14_12# Xcla/Xs2/a 0.03774f
+C260 Xcla/c0 Xcla/Xc4_b/b 0.01086f
+C261 Xcla/Xpor2/in Xcla/b2 0.01824f
+C262 vdd Xdff_a0/a_17_12# 0.01985f
+C263 vdd Xcla/Xpor2_b/a_15_60# 0
+C264 Xdff_c4/a_74_61# gnd 0.03134f
+C265 Xdff_b1/a_52_12# Xdff_b1/a_43_12# 0
+C266 Xcla/Xg2/out Xcla/Xg2/in 0.03751f
+C267 Xcla/a1 gnd 3.00021f
+C268 vdd Xcla/b3 0.31156f
+C269 Xdff_a1/a_17_12# Xcla/b1 0
+C270 Xdff_cin/a_74_61# clk 0.01947f
+C271 gnd Xcla/Xg0/out 0.02591f
+C272 Xdff_a1/a_52_12# gnd 0.00927f
+C273 vdd Xdff_cin/a_17_12# 0.01985f
+C274 Xcla/Xc4_b/a_8_12# Xcla/Xc4_b/e 0.0055f
+C275 Xcla/Xs2/b Xcla/Xc2/in 0.03751f
+C276 Xcla/Xp01_b/a Xcla/a1 0.05201f
+C277 Xcla/Xc4_b/e Xcla/Xc3_b/a_8_12# 0.0055f
+C278 b1 gnd 0.01216f
+C279 Xcla/Xc1_b/b Xcla/Xc4_b/e 0.00824f
+C280 Xdff_s0/a_52_12# Xdff_s0/a_74_61# 0.00339f
+C281 Xcla/Xp01_b/a Xcla/Xg0/out 0.08308f
+C282 Xcla/Xs2/b gnd 0.06209f
+C283 Xcla/Xpor2_b/a_15_60# Xcla/Xpor2/in 0
+C284 vdd Xdff_b3/a_52_12# 0.0591f
+C285 Xdff_s3/a_43_12# gnd 0
+C286 Xcla/Xs3/b Xcla/Xs2/a 0.01789f
+C287 vdd Xcla/Xg23_b/a_8_60# 0.01319f
+C288 Xdff_b1/a_43_12# gnd 0
+C289 Xdff_a3/a_17_61# Xcla/b3 0
+C290 vdd Xcla/b0 0.38061f
+C291 Xcla/Xs0/a_14_12# gnd 0.03015f
+C292 vdd Xcla/Xc2_b/a_8_60# 0.01319f
+C293 b2 Xdff_b2/a_17_12# 0.03701f
+C294 vdd Xdff_c4/a_52_12# 0.0591f
+C295 Xcla/Xg2/out Xcla/Xc3/in 0.16389f
+C296 vdd Xcla/Xpor0/in 0.0296f
+C297 Xcla/c0 Xcla/Xc4_b/a_8_12# 0.00564f
+C298 Xcla/c4 Xcla/a3 0.03902f
+C299 Xcla/c0 Xcla/Xc3_b/a_8_12# 0.00564f
+C300 Xdff_b3/a_74_61# Xcla/b3 0.03125f
+C301 Xdff_b2/a_52_12# a2 0.00111f
+C302 Xcla/Xg1/in gnd 0.00243f
+C303 Xcla/Xc1_b/b Xcla/c0 0.07753f
+C304 vdd Xdff_a1/a_17_12# 0.01985f
+C305 Xcla/b0 Xdff_a0/a_52_12# 0
+C306 Xcla/Xg2/out Xcla/Xg23/in 0.00744f
+C307 Xcla/Xc3_b/b Xcla/Xc3/in 0.0638f
+C308 Xcla/Xpor1/in gnd 0.04403f
+C309 Xcla/Xs0/a Xcla/Xp0/a_14_12# 0.0678f
+C310 clk Xcla/s1 0.08023f
+C311 Xcla/Xg0_b/a_15_12# gnd 0
+C312 Xcla/Xp2/a_14_12# Xcla/Xs2/a 0.0678f
+C313 vdd b2 0.03355f
+C314 vdd Xcla/Xg01/in 0.03067f
+C315 Xdff_b3/a_52_12# Xdff_b3/a_74_61# 0.00339f
+C316 Xcla/Xc4_b/a_8_60# Xcla/Xc4_b/e 0.00564f
+C317 vdd sum2 0.06347f
+C318 Xcla/Xp01_b/a Xcla/Xpor1/in 0.03872f
+C319 vdd Xcla/a3 0.26853f
+C320 Xcla/Xc4_b/e Xcla/Xc3_b/a_8_60# 0.00564f
+C321 a3 gnd 0.01216f
+C322 Xcla/Xg2/out gnd 0.02591f
+C323 Xdff_b0/a_74_61# a0 0.00388f
+C324 vdd Xdff_a3/a_74_61# 0.06074f
+C325 vdd Xdff_s1/a_17_12# 0.01985f
+C326 Xcla/Xc4_b/a_8_12# Xcla/Xc4_b/a_15_12# 0.01498f
+C327 Xcla/Xs1/a Xcla/s1 0.01823f
+C328 clk Xdff_b0/a_74_61# 0.01947f
+C329 Xcla/Xc3_b/b gnd 0.03666f
+C330 vdd Xdff_s3/a_74_61# 0.06074f
+C331 Xcla/Xc4_b/a_35_60# Xcla/Xc4_b/b 0.01325f
+C332 Xdff_a1/a_74_12# Xdff_a1/a_74_61# 0
+C333 Xdff_a3/a_74_12# gnd 0
+C334 clk Xdff_b1/a_17_12# 0.05762f
+C335 vdd sum1_ld 0.05208f
+C336 Xdff_s2/a_74_61# Xdff_s2/a_74_12# 0
+C337 Xcla/a0 Xcla/Xs1/b 0.00876f
+C338 Xcla/Xc3_b/a_8_12# Xcla/Xc3_b/a_15_12# 0.01498f
+C339 Xcla/Xg1/out Xcla/Xg01/in 0.03797f
+C340 Xcla/Xg1/in Xcla/Xg1_b/a_15_12# 0
+C341 Xdff_b2/a_52_12# clk 0.09782f
+C342 Xdff_cin/a_43_12# gnd 0
+C343 Xdff_cin/a_74_61# gnd 0.03134f
+C344 Xdff_b3/a_17_12# b3 0.03701f
+C345 vdd Xcla/Xpor1_b/a_15_60# 0
+C346 Xcla/c0 Xcla/Xc4_b/a_8_60# 0.0055f
+C347 Xcla/c4 Xcla/Xs3/a 0.00708f
+C348 vdd sum2_ld 0.05208f
+C349 Xcla/c0 Xcla/Xc3_b/a_8_60# 0.0055f
+C350 Xdff_c4/a_52_12# Xdff_c4/a_74_61# 0.00339f
+C351 Xcla/Xc4_b/c Xcla/b1 0.00824f
+C352 Xcla/b0 Xcla/Xg0/out 0.00819f
+C353 Xdff_a2/a_74_61# clk 0.01947f
+C354 clk Xcla/s0 0.04238f
+C355 Xcla/Xg2/out Xcla/b2 0.01643f
+C356 Xcla/Xg3_b/a_15_12# gnd 0
+C357 Xcla/a2 Xcla/Xc4_b/c 0.00772f
+C358 Xdff_b0/a_17_61# a0 0.00318f
+C359 Xdff_s3/a_52_12# clk 0.09782f
+C360 Xcla/Xs2/a_14_12# gnd 0.03015f
+C361 Xcla/Xs3/b Xcla/Xc3/in 0.03629f
+C362 vdd Xcla/Xs3/a 0.21276f
+C363 Xcla/Xs0/a gnd 0.01771f
+C364 Xcla/c0 Xcla/Xp0/a_14_12# 0.00839f
+C365 Xcla/b2 Xcla/Xc3_b/b 1.46082f
+C366 a1 Xdff_b1/a_17_12# 0.00335f
+C367 Xcla/Xg01/in Xcla/Xg0/out 0.00744f
+C368 vdd Xcla/Xg3/out 0.11191f
+C369 Xcla/Xc1_b/b Xcla/Xp01/in 0.06173f
+C370 Xcla/b1 Xdff_b1/a_74_61# 0.03125f
+C371 a3 Xcla/b3 0.01562f
+C372 vdd Xdff_s0/a_17_12# 0.01985f
+C373 Xcla/Xp23_b/a Xcla/Xg23/in 0.03056f
+C374 vdd Xcla/a0 2.74701f
+C375 clk Xdff_a0/a_74_61# 0.01947f
+C376 Xdff_b3/a_43_12# gnd 0
+C377 Xcla/Xc4_b/a_8_12# Xcla/Xc4_b/b 0.00121f
+C378 Xdff_s1/a_17_61# Xdff_s1/a_17_12# 0
+C379 Xdff_a3/a_17_12# clk 0.05762f
+C380 Xcla/Xc2/in Xcla/Xc4_b/e 0.00744f
+C381 vdd Xcla/Xc4_b/c 0.22164f
+C382 Xcla/Xp23/in Xcla/Xp23_b/a_15_12# 0
+C383 Xcla/s1 gnd 0.01264f
+C384 Xcla/Xs3/b gnd 0.02241f
+C385 Xcla/Xc4_b/e gnd 0.05115f
+C386 Xdff_b3/a_52_12# a3 0.00111f
+C387 clk Xdff_s0/a_74_61# 0.01947f
+C388 Xcla/Xp23_b/a gnd 0.04699f
+C389 Xcla/s2 Xcla/Xs2/a 0.01823f
+C390 Xdff_b2/a_52_12# Xdff_b2/a_74_61# 0.00339f
+C391 Xdff_c4/a_43_12# gnd 0
+C392 vdd Xdff_s2/a_74_61# 0.06074f
+C393 Xcla/Xg2/out Xcla/Xg23_b/a_8_60# 0.0055f
+C394 Xcla/Xp01_b/a_15_12# gnd 0
+C395 Xcla/Xc4_b/c Xcla/Xc4_b/a 0.15328f
+C396 vdd Xcla/Xpor3/in 0.0296f
+C397 clk Xdff_s0/a_52_12# 0.09782f
+C398 Xcla/Xg0/in gnd 0.00302f
+C399 vdd Xcla/Xg01_b/a_8_60# 0.01319f
+C400 Xcla/Xs3/a Xcla/s3 0.01823f
+C401 Xdff_b0/a_74_61# gnd 0.03134f
+C402 Xdff_b1/a_17_12# gnd 0.03268f
+C403 vdd Xdff_b1/a_74_61# 0.06074f
+C404 Xcla/c0 Xcla/Xc2/in 0.03056f
+C405 Xdff_s0/a_43_12# gnd 0
+C406 Xdff_b2/a_52_12# gnd 0.00927f
+C407 Xcla/c0 gnd 0.09848f
+C408 cout_ld cout 0.04217f
+C409 Xcla/Xs3/b Xcla/b2 0.0522f
+C410 Xcla/Xp2/a_14_12# gnd 0.03015f
+C411 Xdff_b1/a_74_12# gnd 0
+C412 Xcla/Xc4_b/e Xcla/b2 0.00772f
+C413 Xcla/Xp1/a_14_12# Xcla/Xs1/a 0.0678f
+C414 Xdff_a1/a_74_61# clk 0.01947f
+C415 Xcla/Xp23_b/a Xcla/b2 0.00819f
+C416 Xdff_a2/a_74_61# gnd 0.03134f
+C417 Xcla/Xc4_b/a_8_60# Xcla/Xc4_b/a_35_60# 0
+C418 Xdff_b0/a_74_61# Xdff_b0/a_74_12# 0
+C419 clk Xcla/s2 0.04238f
+C420 b3 clk 0.03937f
+C421 Xcla/s0 gnd 0.02738f
+C422 Xcla/c0 Xcla/Xp01_b/a 0
+C423 Xcla/Xc4_b/a_8_60# Xcla/Xc4_b/b 0.00689f
+C424 clk Xdff_cin/a_52_12# 0.09782f
+C425 vdd Xcla/Xs1/b 0.17217f
+C426 Xcla/Xc3_b/a_8_60# Xcla/Xc3_b/a_35_60# 0
+C427 clk Xdff_s1/a_74_61# 0.01947f
+C428 Xcla/Xg1/out Xcla/Xg01_b/a_8_60# 0
+C429 Xdff_s1/a_74_12# Xdff_s1/a_74_61# 0
+C430 Xdff_b3/a_17_12# clk 0.05762f
+C431 Xdff_s3/a_52_12# gnd 0.00927f
+C432 vdd Xcla/b1 0.32003f
+C433 Xdff_b2/a_52_12# Xdff_b2/a_43_12# 0
+C434 sum1 Xdff_s1/a_74_61# 0.03125f
+C435 Xcla/Xc4_b/c Xcla/a1 0.00786f
+C436 Xdff_s2/a_52_12# Xdff_s2/a_43_12# 0
+C437 Xcla/a0 Xcla/Xg0/out 0.00819f
+C438 vdd Xcla/a2 2.53595f
+C439 vdd Xdff_b0/a_52_12# 0.0591f
+C440 Xcla/b0 Xcla/Xs0/a 0.1364f
+C441 Xcla/Xpor1_b/a_15_60# Xcla/Xpor1/in 0
+C442 Xcla/Xg3/in gnd 0.00243f
+C443 vdd Xdff_b1/a_17_61# 0
+C444 sum3_ld sum3 0.04217f
+C445 Xcla/Xc1/in Xcla/Xc1_b/a_15_12# 0
+C446 b0 a0 0.0571f
+C447 Xcla/c0 Xcla/b2 0.00795f
+C448 Xcla/Xp23_b/a Xcla/b3 0.52914f
+C449 Xdff_c4/a_17_12# clk 0.05762f
+C450 vdd Xdff_b2/a_17_12# 0.01985f
+C451 Xdff_b0/a_17_61# Xdff_b0/a_17_12# 0
+C452 Xcla/Xp2/a_14_12# Xcla/b2 0.17765f
+C453 Xdff_b3/a_52_12# Xdff_b3/a_43_12# 0
+C454 Xcla/Xg2/in Xcla/Xg2_b/a_15_12# 0
+C455 Xcla/Xc4_b/a_15_12# gnd 0
+C456 vdd Xcla/c4 0.05334f
+C457 Xdff_a0/a_74_61# gnd 0.03134f
+C458 sum3 gnd 0.02481f
+C459 Xcla/Xs2/b Xcla/Xc4_b/c 0
+C460 Xdff_a2/a_74_61# Xcla/b2 0
+C461 gnd Xcla/Xc3_b/a_15_12# 0
+C462 Xdff_a3/a_17_12# gnd 0.03268f
+C463 Xdff_a2/a_74_61# Xdff_a2/a_74_12# 0
+C464 Xdff_a3/a_74_61# Xdff_a3/a_74_12# 0
+C465 vdd Xdff_a2/a_52_12# 0.0591f
+C466 cout_ld gnd 0.03132f
+C467 Xcla/a2 Xcla/Xpor2/in 0.00557f
+C468 vdd Xdff_b3/a_17_61# 0
+C469 clk b0 0.03937f
+C470 Xcla/b1 Xcla/Xg1/out 0.01666f
+C471 Xdff_s2/a_43_12# gnd 0
+C472 Xdff_s0/a_74_61# gnd 0.03134f
+C473 Xcla/Xs1/b Xcla/Xc1/in 0.03872f
+C474 Xcla/Xg01_b/a_8_60# Xcla/Xg0/out 0.0055f
+C475 Xcla/Xp23_b/a Xcla/Xg23_b/a_8_60# 0.0055f
+C476 Xcla/Xc4_b/a_35_60# Xcla/Xc4/in 0.03718f
+C477 Xcla/b0 Xcla/Xc4_b/e 0.00795f
+C478 Xcla/Xs1/b Xcla/Xs1/a_14_12# 0.17765f
+C479 vdd Xcla/Xp23/in 0.07102f
+C480 Xcla/Xc4/in Xcla/Xc4_b/b 0.06645f
+C481 Xdff_s1/a_52_12# Xdff_s1/a_43_12# 0
+C482 vdd sum0 0.05307f
+C483 Xcla/Xc2_b/a_8_60# Xcla/Xc4_b/e 0.0055f
+C484 Xcla/Xp1/a_14_12# gnd 0.01816f
+C485 Xcla/Xc3_b/a_35_60# Xcla/Xc3/in 0.03718f
+C486 a2 clk 0.06369f
+C487 Xdff_s0/a_52_12# gnd 0.00927f
+C488 Xdff_a3/a_52_12# clk 0.09782f
+C489 Xdff_a2/a_17_61# Xdff_a2/a_17_12# 0
+C490 Xdff_c4/a_52_12# Xdff_c4/a_43_12# 0
+C491 Xcla/Xg0/in Xcla/b0 0.06173f
+C492 vdd Xcla/Xc4_b/a 0.0493f
+C493 vdd Xdff_a0/a_52_12# 0.0591f
+C494 Xcla/b0 Xdff_b0/a_74_61# 0.03125f
+C495 vdd Xcla/Xpor2/in 0.0296f
+C496 Xdff_a2/a_17_61# Xcla/b2 0
+C497 Xcla/Xg2/out Xcla/Xg3/out 0.18146f
+C498 Xcla/Xp01/in gnd 0.00302f
+C499 vdd Xdff_a3/a_17_61# 0
+C500 Xcla/a1 Xcla/b1 2.91558f
+C501 Xcla/c4 Xcla/s3 0.00637f
+C502 Xdff_a1/a_52_12# Xcla/b1 0
+C503 vdd Xcla/Xg1/out 0.11154f
+C504 Xdff_a1/a_74_61# gnd 0.03134f
+C505 Xcla/Xs3/a_14_12# gnd 0.01816f
+C506 Xcla/b0 Xcla/c0 0.02022f
+C507 Xcla/Xg2/out Xcla/Xc4_b/c 0.19204f
+C508 Xcla/s2 gnd 0.02738f
+C509 Xcla/Xp01_b/a Xcla/Xp01/in 0.06363f
+C510 b3 gnd 0.01216f
+C511 Xcla/Xc4_b/b gnd 0.03367f
+C512 Xdff_cin/a_52_12# gnd 0.00927f
+C513 Xcla/Xp23_b/a Xcla/a3 0.05201f
+C514 Xcla/c0 Xcla/Xc2_b/a_8_60# 0.0055f
+C515 Xcla/b3 Xcla/Xg3/in 0.0512f
+C516 Xdff_a1/a_74_12# gnd 0
+C517 Xdff_s1/a_74_61# gnd 0.03134f
+C518 vdd Xcla/Xc1/in 0.0296f
+C519 clk a0 0.06369f
+C520 Xcla/Xs2/b Xcla/b1 0.02102f
+C521 vdd Xdff_b3/a_74_61# 0.06074f
+C522 Xdff_b3/a_17_12# gnd 0.03268f
+C523 Xcla/c0 Xcla/Xpor0/in 0.00427f
+C524 Xdff_s1/a_17_12# Xcla/s1 0.03701f
+C525 Xdff_s0/a_17_61# Xdff_s0/a_17_12# 0
+C526 Xcla/Xc4_b/c Xcla/Xc3_b/b 0.23507f
+C527 Xcla/Xg2_b/a_15_12# gnd 0
+C528 vdd Xcla/Xs1/a_14_12# 0.02732f
+C529 Xdff_a3/a_17_12# Xcla/b3 0
+C530 vdd Xcla/s3 0.03958f
+C531 Xdff_a0/a_74_61# Xdff_a0/a_74_12# 0
+C532 Xcla/Xc4/in Xcla/Xc4_b/a_8_12# 0.05213f
+C533 Xdff_b3/a_74_12# gnd 0
+C534 vdd Xdff_s1/a_52_12# 0.0591f
+C535 vdd Xdff_s1/a_17_61# 0
+C536 Xcla/Xc3/in Xcla/Xc3_b/a_8_12# 0.05213f
+C537 Xdff_s3/a_74_12# gnd 0
+C538 vdd Xdff_c4/a_74_61# 0.06074f
+C539 Xdff_c4/a_17_12# gnd 0.03268f
+C540 vdd Xcla/a1 0.27662f
+C541 Xdff_b2/a_74_61# a2 0.00388f
+C542 Xcla/Xg1/in Xcla/b1 0.0512f
+C543 clk cin 0.0622f
+C544 vdd Xcla/Xg0/out 0.52411f
+C545 vdd Xdff_a1/a_52_12# 0.0591f
+C546 Xcla/b0 Xdff_a0/a_74_61# 0
+C547 Xcla/Xc4_b/b Xcla/b2 0.00795f
+C548 Xdff_c4/a_74_12# gnd 0
+C549 b0 gnd 0.01216f
+C550 Xcla/a0 Xcla/Xs0/a 0.01823f
+C551 Xcla/b1 Xcla/Xpor1/in 0.02942f
+C552 vdd b1 0.03355f
+C553 Xdff_s3/a_17_61# Xdff_s3/a_17_12# 0
+C554 Xdff_s2/a_17_61# Xdff_s2/a_17_12# 0
+C555 Xdff_a0/a_17_61# Xdff_a0/a_17_12# 0
+C556 vdd Xcla/Xs2/b 0.14788f
+C557 clk Xdff_s3/a_17_12# 0.05762f
+C558 Xcla/s2 Xdff_s2/a_17_12# 0.03701f
+C559 b0 Xdff_b0/a_17_12# 0.03701f
+C560 Xcla/Xg23/in Xcla/Xg23_b/a_15_12# 0
+C561 Xcla/Xc4_b/a_8_12# gnd 0.0355f
+C562 Xdff_b0/a_43_12# gnd 0
+C563 Xcla/Xs3/b Xcla/Xs3/a 0.14219f
+C564 gnd Xcla/Xc3_b/a_8_12# 0.04733f
+C565 Xcla/Xc1_b/b gnd 0.03795f
+C566 a1 clk 0.06369f
+C567 a2 gnd 0.01216f
+C568 vdd Xcla/Xs0/a_14_12# 0.02732f
+C569 Xcla/a1 Xcla/Xg1/out 0.01618f
+C570 Xdff_a3/a_52_12# gnd 0.00927f
+C571 Xcla/a3 Xcla/Xg3/in 0.06363f
+C572 Xdff_cin/a_74_12# gnd 0
+C573 Xcla/Xs2/a gnd 0.01771f
+C574 Xcla/Xg2/out Xcla/a2 0.01614f
+C575 Xcla/Xg1/out Xcla/Xg0/out 0.18146f
+C576 gnd Xcla/Xg23_b/a_15_12# 0
+C577 Xcla/Xc1_b/b Xcla/Xp01_b/a 0.07239f
+C578 vdd Xdff_c4/a_17_61# 0
+C579 Xcla/Xp23_b/a Xcla/Xg3/out 0.11682f
+C580 Xcla/Xc2/in Xcla/Xc2_b/a_15_12# 0
+C581 Xdff_a2/a_43_12# gnd 0
+C582 Xdff_s3/a_52_12# Xdff_s3/a_74_61# 0.00339f
+C583 Xcla/a0 Xcla/Xc4_b/e 0.00795f
+C584 Xdff_b2/a_17_61# a2 0.00318f
+C585 vdd Xcla/Xg1/in 0.07102f
+C586 clk Xdff_b1/a_52_12# 0.09782f
+C587 Xdff_s2/a_52_12# clk 0.09782f
+C588 Xcla/Xc2_b/a_15_12# gnd 0
+C589 Xcla/Xc4_b/c Xcla/Xc4_b/e 0.67873f
+C590 Xcla/Xc1/in Xcla/Xg0/out 0.02112f
+C591 Xcla/b0 Xdff_a0/a_17_61# 0
+C592 Xdff_b2/a_74_61# clk 0.01947f
+C593 Xcla/a2 Xcla/Xc3_b/b 0.0967f
+C594 vdd Xcla/Xpor1/in 0.0296f
+C595 Xdff_b3/a_17_61# a3 0.00318f
+C596 a2 Xdff_a2/a_17_12# 0.03701f
+C597 Xcla/Xg0/in Xcla/a0 0.06363f
+C598 a0 gnd 0.01216f
+C599 a2 Xcla/b2 0.01562f
+C600 Xdff_s3/a_74_61# sum3 0.03125f
+C601 vdd a3 0.06798f
+C602 Xcla/Xs1/b Xcla/Xs0/a 0.02716f
+C603 Xcla/Xp23_b/a Xcla/Xpor3/in 0.03872f
+C604 vdd Xcla/Xg2/out 0.68322f
+C605 Xdff_b0/a_17_12# a0 0.00335f
+C606 Xcla/Xs2/a Xcla/b2 0.1364f
+C607 Xdff_a0/a_43_12# gnd 0
+C608 Xcla/a0 Xcla/c0 0.01011f
+C609 clk gnd 0.16503f
+C610 Xdff_s1/a_74_12# gnd 0
+C611 Xcla/Xg1/in Xcla/Xg1/out 0.03872f
+C612 Xcla/c0 Xcla/Xc4_b/c 0.03231f
+C613 Xcla/s0 Xdff_s0/a_17_12# 0.03701f
+C614 sum1 gnd 0.02481f
+C615 vdd Xcla/Xc1_b/a_8_60# 0.01319f
+C616 Xcla/Xs2/b Xcla/a1 0.01079f
+C617 clk Xdff_b0/a_17_12# 0.05762f
+C618 vdd Xcla/Xc3_b/b 0.17901f
+C619 a1 Xdff_b1/a_52_12# 0.00111f
+C620 Xcla/Xp23/in Xcla/Xc3_b/b 0.04083f
+C621 vdd Xdff_s0/a_17_61# 0
+C622 Xcla/Xg2/in gnd 0.00302f
+C623 vdd Xdff_cin/a_74_61# 0.06074f
+C624 cin gnd 0.0125f
+C625 Xcla/Xs1/b Xcla/s1 0.1364f
+C626 Xcla/Xp0/a_14_12# gnd 0.03015f
+C627 Xcla/Xs1/a gnd 0.0028f
+C628 Xdff_a3/a_52_12# Xcla/b3 0
+C629 Xcla/Xg3/in Xcla/Xg3/out 0.03872f
+C630 Xdff_a2/a_17_12# clk 0.05762f
+C631 sum0_ld gnd 0.03132f
+C632 Xdff_s3/a_17_12# gnd 0.03268f
+C633 Xcla/Xpor2/in Xcla/Xc3_b/b 0.03872f
+C634 Xcla/b1 Xcla/Xc4_b/e 0.00801f
+C635 Xdff_b3/a_74_61# a3 0.00388f
+C636 clk Xcla/b2 0.0126f
+C637 Xcla/Xg1/in Xcla/a1 0.06363f
+C638 a1 gnd 0.01216f
+C639 Xcla/a0 Xdff_a0/a_74_61# 0.03125f
+C640 Xcla/c0 Xcla/Xc1_b/a_15_12# 0.00317f
+C641 Xcla/Xs3/b Xcla/a2 0.02561f
+C642 cout gnd 0.02481f
+C643 Xdff_b1/a_74_61# Xdff_b1/a_74_12# 0
+C644 Xcla/a2 Xcla/Xc4_b/e 0.00772f
+C645 vdd Xcla/Xs2/a_14_12# 0.02732f
+C646 vdd Xcla/Xs0/a 0.21283f
+C647 Xcla/Xp23_b/a Xcla/a2 0.00819f
+C648 Xcla/a1 Xcla/Xpor1/in 0.00557f
+C649 Xdff_a1/a_17_61# Xdff_a1/a_17_12# 0
+C650 Xcla/b0 Xcla/Xc1_b/b 1.34559f
+C651 Xcla/Xc4_b/c Xcla/Xc3_b/a_15_12# 0.00255f
+C652 Xcla/Xc1_b/a_8_60# Xcla/Xc1/in 0.02117f
+C653 a0 Xdff_a0/a_17_12# 0.03701f
+C654 clk Xdff_s2/a_17_12# 0.05762f
+C655 Xdff_a1/a_43_12# gnd 0
+C656 Xcla/c4 Xcla/Xs3/b 0.00678f
+C657 Xcla/b2 Xcla/Xg2/in 0.06173f
+C658 Xcla/Xc4/in gnd 0.00333f
+C659 gnd Xcla/Xc3/in 0.02415f
+C660 Xdff_b1/a_52_12# gnd 0.00927f
+C661 Xdff_s2/a_52_12# gnd 0.00927f
+C662 Xcla/Xc1_b/b Xcla/Xpor0/in 0.03872f
+C663 Xcla/Xs1/b Xcla/c0 0.00368f
+C664 clk Xdff_a0/a_17_12# 0.05762f
+C665 Xdff_b2/a_74_61# gnd 0.03134f
+C666 Xdff_b0/a_52_12# Xdff_b0/a_74_61# 0.00339f
+C667 Xcla/c0 Xcla/b1 0.00824f
+C668 clk Xcla/b3 0.0126f
+C669 gnd Xcla/Xg23/in 0.02358f
+C670 vdd Xcla/s1 0.04998f
+C671 Xdff_s3/a_74_61# Xdff_s3/a_74_12# 0
+C672 Xdff_b1/a_17_61# Xdff_b1/a_17_12# 0
+C673 Xdff_cin/a_17_12# Xdff_cin/a_17_61# 0
+C674 vdd Xcla/Xs3/b 0.18107f
+C675 Xdff_cin/a_17_12# clk 0.05762f
+C676 Xcla/a2 Xcla/c0 0.00795f
+C677 vdd Xcla/Xc4_b/e 0.35735f
+C678 Xcla/Xs3/a Xcla/Xs3/a_14_12# 0.03774f
+C679 vdd Xcla/Xp23_b/a 0.10128f
+C680 Xcla/a2 Xcla/Xp2/a_14_12# 0.03774f
+C681 b2 a2 0.0571f
+C682 Xcla/Xc2/in gnd 0.02398f
+C683 Xcla/Xp23_b/a Xcla/Xp23/in 0.06363f
+C684 Xcla/Xc1_b/a_8_60# Xcla/Xg0/out 0.00613f
+C685 sum3_ld gnd 0.03132f
+C686 Xcla/a2 Xdff_a2/a_74_61# 0.03125f
+C687 Xcla/b0 a0 0.01562f
+C688 Xdff_s0/a_74_61# Xdff_s0/a_74_12# 0
+C689 Xdff_b3/a_52_12# clk 0.09782f
+C690 Xdff_cin/a_17_12# cin 0.03701f
+C691 Xcla/Xg0/in vdd 0.07209f
+C692 Xcla/Xc4_b/e Xcla/Xc4_b/a 0
+C693 Xcla/b0 clk 0.0126f
+C694 vdd Xdff_b0/a_74_61# 0.06074f
+C695 Xdff_b0/a_17_12# gnd 0.03268f
+C696 Xcla/Xp01_b/a gnd 0.04699f
+C697 Xdff_b2/a_74_61# Xcla/b2 0.03125f
+C698 Xcla/Xc4_b/c Xcla/Xc4_b/a_35_60# 0.00471f
+C699 Xdff_a2/a_52_12# Xdff_a2/a_74_61# 0.00339f
+C700 vdd Xdff_b1/a_17_12# 0.01985f
+C701 Xdff_a3/a_52_12# Xdff_a3/a_74_61# 0.00339f
+C702 Xcla/Xc4_b/c Xcla/Xc3_b/a_35_60# 0
+C703 Xcla/Xc4_b/c Xcla/Xc4_b/b 0.46251f
+C704 Xdff_c4/a_52_12# clk 0.09782f
+C705 vdd Xdff_b2/a_52_12# 0.0591f
+C706 Xcla/Xg01_b/a_15_12# gnd 0
+C707 vdd Xcla/c0 0.28011f
+C708 Xdff_b0/a_74_12# gnd 0
+C709 Xcla/Xp3/a_14_12# gnd 0.01816f
+C710 vdd Xcla/Xp2/a_14_12# 0.02732f
+C711 Xdff_b2/a_43_12# gnd 0
+C712 vdd Xdff_a2/a_74_61# 0.06074f
+C713 Xdff_a1/a_17_12# clk 0.05762f
+C714 Xdff_a2/a_17_12# gnd 0.03268f
+C715 vdd Xcla/s0 0.03958f
+C716 Xcla/b0 Xcla/Xp0/a_14_12# 0.17765f
+C717 Xcla/Xs1/a_14_12# Xcla/s1 0.0678f
+C718 Xcla/b2 gnd 0.04207f
+C719 Xcla/Xs2/b Xcla/Xs2/a_14_12# 0.17765f
+C720 Xcla/Xs3/b Xcla/s3 0.1364f
+C721 b2 clk 0.03937f
+C722 vdd Xdff_s3/a_52_12# 0.0591f
+C723 Xcla/c0 Xcla/Xc4_b/a 0
+C724 Xdff_a2/a_74_12# gnd 0
+C725 Xcla/Xg1_b/a_15_12# gnd 0
+C726 Xcla/Xp1/a_14_12# Xcla/b1 0.17765f
+C727 vdd Xdff_b0/a_17_61# 0
+C728 Xdff_s2/a_17_12# gnd 0.03268f
+C729 Xcla/Xs0/a Xcla/Xs0/a_14_12# 0.03774f
+C730 vdd Xcla/Xg3/in 0.07102f
+C731 Xcla/a1 Xcla/Xc4_b/e 0.00763f
+C732 Xdff_a3/a_74_61# clk 0.01947f
+C733 Xcla/Xg2/out Xcla/Xc3_b/b 1.16723f
+C734 Xdff_s1/a_17_12# clk 0.05762f
+C735 Xcla/Xc4_b/e Xcla/Xg0/out 0.01279f
+C736 vdd Xdff_a0/a_74_61# 0.06074f
+C737 Xcla/c0 Xcla/Xc1/in 0.03865f
+C738 vdd sum3 0.06347f
+C739 Xdff_a0/a_17_12# gnd 0.03268f
+C740 Xdff_a2/a_17_12# Xcla/b2 0
+C741 Xdff_s3/a_74_61# clk 0.01947f
+C742 vdd Xdff_a3/a_17_12# 0.01985f
+C743 Xcla/Xc4_b/c Xcla/Xc4_b/a_8_12# 0.0082f
+C744 a1 Xdff_a1/a_17_12# 0.03701f
+C745 Xcla/a0 Xcla/Xc1_b/b 0.09693f
+C746 Xcla/b3 gnd 0.05573f
+C747 vdd cout_ld 0.05208f
+C748 vdd Xdff_a2/a_17_61# 0
+C749 Xcla/Xc4_b/c Xcla/Xc3_b/a_8_12# 0.02153f
+C750 Xdff_a1/a_74_61# Xcla/b1 0
+C751 Xcla/Xg23_b/a_8_60# Xcla/Xg23/in 0.02117f
+C752 Xdff_a0/a_74_12# gnd 0
+C753 sum1_ld sum1 0.04217f
+C754 Xdff_cin/a_17_12# gnd 0.03268f
+C755 vdd Xdff_s0/a_74_61# 0.06074f
+C756 Xcla/Xg0/in Xcla/Xg0/out 0.03751f
+C757 sum0 Xdff_s0/a_74_61# 0.03125f
+C758 Xcla/Xc4_b/a_15_12# Xcla/Xc4_b/a 0
+C759 Xdff_a0/a_52_12# Xdff_a0/a_74_61# 0.00339f
+C760 Xdff_cin/a_74_61# 0 0.48068f 
+C761 Xdff_cin/a_52_12# 0 0.39095f 
+C762 Xdff_cin/a_17_12# 0 0.37777f 
+C763 cin 0 0.76501f 
+C764 clk 0 45.87822f 
+C765 sum3 0 0.99219f 
+C766 Xdff_s3/a_74_61# 0 0.48068f 
+C767 Xdff_s3/a_52_12# 0 0.39095f 
+C768 Xdff_s3/a_17_12# 0 0.37777f 
+C769 sum2 0 0.99219f 
+C770 Xdff_s2/a_74_61# 0 0.48068f 
+C771 Xdff_s2/a_52_12# 0 0.39095f 
+C772 Xdff_s2/a_17_12# 0 0.37777f 
+C773 sum1 0 0.99219f 
+C774 Xdff_s1/a_74_61# 0 0.48068f 
+C775 Xdff_s1/a_52_12# 0 0.39095f 
+C776 Xdff_s1/a_17_12# 0 0.37777f 
+C777 sum0 0 0.99485f 
+C778 Xdff_s0/a_74_61# 0 0.48068f 
+C779 Xdff_s0/a_52_12# 0 0.39095f 
+C780 Xdff_s0/a_17_12# 0 0.37777f 
+C781 Xcla/Xc4_b/b 0 1.08494f 
+C782 Xcla/Xc4_b/e 0 2.0417f 
+C783 Xcla/Xg01/in 0 0.61914f 
+C784 Xcla/Xg01_b/a_8_60# 0 0.04267f 
+C785 Xcla/Xg1/out 0 1.87699f 
+C786 Xcla/Xc3_b/a_8_12# 0 0.07884f 
+C787 Xcla/Xc3/in 0 1.40312f 
+C788 Xcla/Xc3_b/a_35_60# 0 0.03976f 
+C789 Xcla/Xc3_b/a_8_60# 0 0.05237f 
+C790 gnd 0 49.39386f 
+C791 Xcla/Xpor0/in 0 0.56412f 
+C792 Xcla/b0 0 4.46958f 
+C793 Xcla/a0 0 3.75358f 
+C794 vdd 0 0.30745p 
+C795 Xcla/Xg0/in 0 0.48634f 
+C796 Xcla/Xc3_b/b 0 2.4488f 
+C797 Xcla/Xc4_b/a 0 1.06432f 
+C798 Xcla/Xg2/in 0 0.48634f 
+C799 Xcla/b2 0 5.16522f 
+C800 Xcla/Xpor2/in 0 0.56412f 
+C801 Xcla/a2 0 4.48513f 
+C802 Xcla/Xc1_b/b 0 2.21038f 
+C803 Xcla/Xp23/in 0 0.53423f 
+C804 Xcla/Xp23_b/a 0 3.57758f 
+C805 Xcla/c4 0 1.61729f 
+C806 Xcla/Xs3/b 0 2.6833f 
+C807 Xcla/Xs2/b 0 2.48161f 
+C808 Xcla/Xs1/b 0 2.25719f 
+C809 Xcla/Xg2/out 0 3.28425f 
+C810 Xcla/Xg1/in 0 0.52622f 
+C811 Xcla/Xg0/out 0 2.21752f 
+C812 Xcla/Xg23/in 0 0.6541f 
+C813 Xcla/Xg23_b/a_8_60# 0 0.04267f 
+C814 Xcla/Xg3/out 0 2.37684f 
+C815 Xcla/Xc2/in 0 0.61914f 
+C816 Xcla/Xc2_b/a_8_60# 0 0.04267f 
+C817 Xcla/Xc4_b/c 0 2.83884f 
+C818 Xcla/Xs3/a 0 1.33202f 
+C819 Xcla/Xp3/a_14_12# 0 0.4192f 
+C820 Xcla/a3 0 3.49884f 
+C821 Xcla/Xs2/a 0 1.31899f 
+C822 Xcla/Xp2/a_14_12# 0 0.4192f 
+C823 Xcla/Xpor1/in 0 0.57002f 
+C824 Xcla/b1 0 4.52021f 
+C825 Xcla/a1 0 3.23358f 
+C826 Xcla/Xc4_b/a_8_12# 0 0.07884f 
+C827 Xcla/Xc4/in 0 1.35874f 
+C828 Xcla/Xc4_b/a_35_60# 0 0.03976f 
+C829 Xcla/Xc4_b/a_8_60# 0 0.05237f 
+C830 Xcla/Xs1/a 0 1.33202f 
+C831 Xcla/Xp1/a_14_12# 0 0.4192f 
+C832 Xcla/Xs0/a 0 1.31899f 
+C833 Xcla/Xp0/a_14_12# 0 0.4192f 
+C834 Xcla/s2 0 1.38281f 
+C835 Xcla/Xs2/a_14_12# 0 0.4192f 
+C836 Xcla/s3 0 1.56727f 
+C837 Xcla/Xs3/a_14_12# 0 0.4192f 
+C838 Xcla/s1 0 1.56462f 
+C839 Xcla/Xs1/a_14_12# 0 0.4192f 
+C840 Xcla/Xpor3/in 0 0.57002f 
+C841 Xcla/b3 0 5.15423f 
+C842 Xcla/Xg3/in 0 0.52622f 
+C843 Xcla/s0 0 1.38546f 
+C844 Xcla/Xs0/a_14_12# 0 0.4192f 
+C845 Xcla/Xp01/in 0 0.49436f 
+C846 Xcla/Xp01_b/a 0 2.64737f 
+C847 Xcla/Xc1/in 0 0.6502f 
+C848 Xcla/Xc1_b/a_8_60# 0 0.04267f 
+C849 Xcla/c0 0 7.51874f 
+C850 cout_ld 0 0.37753f 
+C851 Xdff_a3/a_74_61# 0 0.48068f 
+C852 Xdff_a3/a_52_12# 0 0.39095f 
+C853 Xdff_a3/a_17_12# 0 0.37777f 
+C854 a3 0 0.71437f 
+C855 Xdff_b3/a_74_61# 0 0.48068f 
+C856 Xdff_b3/a_52_12# 0 0.39095f 
+C857 Xdff_b3/a_17_12# 0 0.37777f 
+C858 b3 0 0.55614f 
+C859 Xdff_a2/a_74_61# 0 0.48068f 
+C860 Xdff_a2/a_52_12# 0 0.39095f 
+C861 Xdff_a2/a_17_12# 0 0.37777f 
+C862 a2 0 0.71437f 
+C863 cout 0 0.99219f 
+C864 Xdff_c4/a_74_61# 0 0.48068f 
+C865 Xdff_c4/a_52_12# 0 0.39095f 
+C866 Xdff_c4/a_17_12# 0 0.37777f 
+C867 Xdff_a1/a_74_61# 0 0.48068f 
+C868 Xdff_a1/a_52_12# 0 0.39095f 
+C869 Xdff_a1/a_17_12# 0 0.37777f 
+C870 a1 0 0.63539f 
+C871 Xdff_b2/a_74_61# 0 0.48068f 
+C872 Xdff_b2/a_52_12# 0 0.39095f 
+C873 Xdff_b2/a_17_12# 0 0.37777f 
+C874 b2 0 0.55614f 
+C875 sum3_ld 0 0.37753f 
+C876 Xdff_a0/a_74_61# 0 0.48068f 
+C877 Xdff_a0/a_52_12# 0 0.39095f 
+C878 Xdff_a0/a_17_12# 0 0.37777f 
+C879 a0 0 0.71437f 
+C880 Xdff_b1/a_74_61# 0 0.48068f 
+C881 Xdff_b1/a_52_12# 0 0.39095f 
+C882 Xdff_b1/a_17_12# 0 0.37777f 
+C883 b1 0 0.55614f 
+C884 sum2_ld 0 0.37753f 
+C885 Xdff_b0/a_74_61# 0 0.48068f 
+C886 Xdff_b0/a_52_12# 0 0.39095f 
+C887 Xdff_b0/a_17_12# 0 0.37777f 
+C888 b0 0 0.55614f 
+C889 sum1_ld 0 0.34288f 
+C890 sum0_ld 0 0.42743f 

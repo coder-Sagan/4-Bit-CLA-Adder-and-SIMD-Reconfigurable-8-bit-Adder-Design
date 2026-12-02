@@ -1,0 +1,13 @@
+* SPICE3 file created from nor2.ext - technology: scmos
+
+.option scale=90n
+
+M1000 a_15_60# a vdd vdd pfet w=40 l=2
++  ad=0.12n pd=46u as=0.2n ps=90u
+M1001 out a gnd Gnd nfet w=10 l=2
++  ad=30p pd=16u as=50p ps=30u
+M1002 out b a_15_60# vdd pfet w=40 l=2
++  ad=0.2n pd=90u as=0.12n ps=46u
+M1003 gnd b out Gnd nfet w=10 l=2
++  ad=50p pd=30u as=30p ps=16u
+C0 vdd 0 3.27237f **FLOATING

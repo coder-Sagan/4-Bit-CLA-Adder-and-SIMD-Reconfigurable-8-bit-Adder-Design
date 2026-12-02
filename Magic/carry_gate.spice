@@ -1,0 +1,25 @@
+* SPICE3 file created from carry_gate.ext - technology: scmos
+
+.option scale=90n
+
+M1000 vdd d a_8_60# vdd pfet w=60 l=2
++  ad=0.24n pd=68u as=0.3n ps=0.13m
+M1001 a_8_60# e vdd vdd pfet w=60 l=2
++  ad=0.24n pd=68u as=0.24n ps=68u
+M1002 a_15_12# d a_8_12# Gnd nfet w=30 l=2
++  ad=0.12n pd=38u as=0.15n ps=70u
+M1003 a_35_60# c a_8_60# vdd pfet w=60 l=2
++  ad=0.18n pd=68u as=0.24n ps=68u
+M1004 gnd e a_15_12# Gnd nfet w=30 l=2
++  ad=90p pd=38u as=0.12n ps=38u
+M1005 out a a_35_60# vdd pfet w=60 l=2
++  ad=0.3n pd=0.13m as=0.3n ps=0.13m
+M1006 vdd b a_35_60# vdd pfet w=30 l=2
++  ad=0.15n pd=70u as=0.18n ps=68u
+M1007 a_8_12# c gnd Gnd nfet w=15 l=2
++  ad=90p pd=38u as=90p ps=38u
+M1008 gnd a out Gnd nfet w=10 l=2
++  ad=50p pd=30u as=0.11n ps=44u
+M1009 out b a_8_12# Gnd nfet w=30 l=2
++  ad=0.11n pd=44u as=90p ps=38u
+C0 vdd 0 6.12154f **FLOATING

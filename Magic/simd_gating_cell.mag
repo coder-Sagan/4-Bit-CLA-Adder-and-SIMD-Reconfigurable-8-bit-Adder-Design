@@ -1,0 +1,38 @@
+magic
+tech scmos
+timestamp 1796237109
+<< checkpaint >>
+rect -73 -13 195 202
+rect -71 -65 193 -13
+rect -67 -67 189 -65
+<< nwell >>
+rect -6 54 128 135
+<< metal1 >>
+rect -4 128 126 132
+rect -4 36 4 40
+rect 76 37 102 41
+rect 118 36 126 40
+rect -4 2 126 6
+<< m2contact >>
+rect 76 53 80 57
+rect 44 46 48 50
+rect 20 36 24 40
+<< metal2 >>
+rect 20 61 80 65
+rect 20 40 24 61
+rect 76 57 80 61
+rect 44 24 48 46
+rect -4 20 48 24
+use inv_1x  Xinv_ctrl
+timestamp 1795934905
+transform 1 0 0 0 1 -1
+box 0 1 24 135
+use inv_1x  Xinv_out
+timestamp 1795934905
+transform 1 0 98 0 1 -1
+box 0 1 24 135
+use nand2  Xnand
+timestamp 1795936509
+transform 1 0 44 0 1 -1
+box 0 1 36 135
+<< end >>

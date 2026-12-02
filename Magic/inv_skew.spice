@@ -1,0 +1,9 @@
+* SPICE3 file created from inv_skew.ext - technology: scmos
+
+.option scale=90n
+
+M1000 out in vdd vdd pfet w=30 l=2
++  ad=0.15n pd=70u as=0.15n ps=70u
+M1001 out in gnd Gnd nfet w=24 l=2
++  ad=0.12n pd=58u as=0.12n ps=58u
+C0 vdd 0 2.11236f **FLOATING
